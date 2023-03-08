@@ -4,7 +4,8 @@ AAS Management is about managing Asset Administration Shells (AAS), which are a 
 # Goals
 The goal of this project is to develop a concept and implementation for the management of Asset Administration Shells (AAS) with different user roles and access permissions. The main use cases and usability concepts are to be identified, and a concept for AAS management is to be created to allow users with the "Admin" role to add, remove, and set access permissions for specific user groups to AAS content. The concept is to be specified as a REST API in openapi, and a database interface is to be implemented in MongoDB for user and data management (i.e., providing AASX files through the database). Functionality is then to be implemented in the backend of the AAS server, and a frontend is to be designed and implemented for human-centered representation of data and user management. The functionality is to be tested, and online user documentation is to be created. The ultimate goal is to publish the results as an open-source project of the IDTA.
 # Design and Software development by
-. Mohaddeseh Tibashi
-. Luka Pavic
-. Jonas Graubner
-. Paul Brenner
+ * Mohaddeseh Tibashi
+ * Luka Pavic
+ * Jonas Graubner
+ * Paul Brenner
+ * Selvana Ayunda
