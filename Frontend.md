@@ -20,7 +20,6 @@ to use in App.js:
 import { API_URL } from "./utils/constanst";
 + GET-Methode:
 ![image](https://user-images.githubusercontent.com/96350423/225244035-e2353605-5a0c-4a5a-998e-19da7397a4c3.png)
-
 + POST-Methode:
 ![image](https://user-images.githubusercontent.com/96350423/225244415-bf1f9e4f-b135-44f9-91b9-9133d49c3588.png)
 + PUT-Methode:
