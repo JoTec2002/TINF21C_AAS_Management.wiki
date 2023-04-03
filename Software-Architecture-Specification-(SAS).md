@@ -1,9 +1,3 @@
-**TINF21C, SWE I Praxisprojekt 2022**
-
-Software Architecture Specification (SAS)
-
-**Project: AAS-Management**
-
 **Customer:** Rentschler & Holder
  Rotebühlplatz 41
  70178 Stuttgart
@@ -26,8 +20,6 @@ Software Architecture Specification (SAS)
   * [2.1 System Environment](#21-system-environment)
   * [2.2 Software Environment](#22-software-environment)
 - [3 Architecture](#3-architecture)
-  * [3.1 Architectural Concept](#31-architectural-concept)
-  * [3.2 Architectural Model](#32-architectural-model)
 - [4 System Design](#4-system-design)
 - [5 Subsystem Specification](#5-subsystem-specification)
   * [5.1 MOD01 MongoDB](#51-mod01-mongodb)
@@ -50,15 +42,16 @@ The AAS-Management shall be implemented as a full stack solution with a web appl
 
 The Frontend is Build using the React framework, a JavaScript library for building user interfaces (UI). For broad compatibility the proprietary code is compiled into HTML, CSS and JavaScript Code after the development process. A node,js Server is used during local development.
 
-The AASX-Server is based on the AASX Server of the IDTA (Branch MasterV3 [https://github.com/admin-shell-io/aasx-server/commit/c5091b4b53d6788bff7865de3a39cb084a734981](https://github.com/admin-shell-io/aasx-server/commit/c5091b4b53d6788bff7865de3a39cb084a734981)). This Server was modified so that it communicates with an MongoDB for persistent storage.
+The AASX-Server is based on the AASX Server of the IDTA (Branch "MasterV3" - Commit [c5091b4b53d6788bff7865de3a39cb084a734981](https://github.com/admin-shell-io/aasx-server/commit/c5091b4b53d6788bff7865de3a39cb084a734981)). This Server was modified so that it communicates with an MongoDB for persistent storage. The Server is started with the security active.
 
 # 3 Architecture
 
-## 3.1 Architectural Concept
-
 ![image](https://user-images.githubusercontent.com/82174634/229571618-83695751-c52f-4f96-8e1e-74c3d1162dab.png)
+The Application is split into the Server Side and the Client Side. The Server Side contains an MongoDB Instance and the AASX Server. The Client Side contains the Web frontend.<br/>
+The MongoDB handles all Storgae Operations.<br/>
+The AASX Server provides thee REST-API for the frontend and the Connection to the MongoDB. Furthermore is an Authentification Server provided by the AASX Server to handle the different user roles.<br />
+The Web frontend Calls the API and provides the user with an Interface for the AAS Management and the user controll.
 
-## 3.2 Architectural Model
 
 # 4 System Design
 
@@ -69,66 +62,51 @@ The AASX-Server is based on the AASX Server of the IDTA (Branch MasterV3 [https:
 ## 5.1 MOD01 MongoDB
 
 | Subsystem specification ID | MOD01 |
-| --- | --- |
-| System requirements covered |
-- AASM-F20 AAS content data management
-- AASM-D10 MongoDB
-- AASM-NF20 Reliability
- |
+|---|---|
+| System requirements covered | <ul><li>AASM-F20 AAS content data management </li><li> AASM-D10 MongoDB </li><li> AASM-NF20 Reliability </li></ul> |
 | Service | The MongoDB Server provides a reliable place to store all AAS Assets. |
-| Interfaces | PHP MongoDB Driver |
+| Interfaces | MongoDB C# Driver |
 | External data | none |
 | Storage location | _This shall be added in the fourth semester_ |
 | Module documentation | --- |
+<br/>
 
-## 5.2MOD02 Backend API
+## 5.2 MOD02 Backend API
 
 | Subsystem specification ID | MOD02 |
 | --- | --- |
-| System requirements covered |
-- AASM-F10 Identity & Access Management
-- AASM-F40 Rest-API Support
-- AASM-F50 Error Display
- |
+| System requirements covered | <ul><li>AASM-F10 Identity & Access Management</li><li>AASM-F40 Rest-API Support</li><li>AASM-F50 Error Display</li></ul> |
 | Service | The connection between the Backend and the Frontend is realised via the REST-API. All Data that is shown in the Frontend is provided via the REST-API. The API is sending the Data according to the user role. |
 | Interfaces | software |
 | External data | none |
 | Storage location | _This shall be added in the fourth semester_ |
 | Module documentation | --- |
+<br />
 
-## 5.3MOD03 Web Application
+## 5.3 MOD03 Web Application
 
 | Subsystem specification ID | MOD03 |
 | --- | --- |
-| System requirements covered |
-- AASM-FX0 GUI Components
-- AASM-F30 Search functionalities
-- AASM-F50 Error Display
-- AASM-NF10 Usability
- |
+| System requirements covered | <ul><li>AASM-FX0 GUI Components</li><li>AASM-F30 Search functionalities</li><li>AASM-F50 Error Display</li><li>AASM-NF10 Usability</li></ul> |
 | Service | The Web Application represents the User Interface to the AAS Management. The user can login an perform actions according to his user role. Any unsolvable error is presented to the user. |
 | Interfaces | Software, REST-API |
 | External data | none |
 | Storage location | _This shall be added in the fourth semester_ |
 | Module documentation | --- |
+<br />
 
-# 6Technical Concepts
+# 6 Technical Concepts
 
 Release / Approval
 
 Approval is made by the customer and the suppliers
 
-| **Date:** |
- |
+**Date:**<br/>
+**Signature Customer:**<br/>
+**Signature Suppliers:**<br/>
+
+
+| Document author | Jonas Graubner | 
 | --- | --- |
-| **Signature Customer:** |
- |
-| **Signature Suppliers:** |
- |
-
-
-| Document author | Jonas Graubner | Created on | 30.10.2022 |
-| --- | --- | --- | --- |
-| Filename | TINF21C\_SAS\_Team\_2\_0v1.doc |
-| Number of pages |
- | Duale Hochschule Baden-Württemberg |
+| Created on | 30.10.2022 |
+Duale Hochschule Baden-Württemberg
