@@ -162,7 +162,6 @@ This section reflects on different business processes and use cases which shall 
 | **Related Business Process** | \<AASM-BP.02\> |
 | **Use Cases Objective** | User wants to log out of his account. |
 | **System Boundary** |
- |
 | **Precondition** | User is already logged in. |
 | **Postcondition on success** | The web application shall not be closed until the user is logged out. |
 | **Involved Roles** | Any user and GUI |
@@ -173,7 +172,6 @@ This section reflects on different business processes and use cases which shall 
 | **Related Business Process** | \<AASM-BP.03\> |
 | **Use Cases Objective** | The user wants to use the self-services for e-mail and password change to modify these components of the account. |
 | **System Boundary** |
- |
 | **Precondition** | The user is already logged in, has the current password of the account and the database system is running. |
 | **Postcondition on success** | The web application may not be closed until these changes have also been changed in the database system. |
 | **Involved Roles** | Any user, GUI and database interface |
@@ -184,7 +182,6 @@ This section reflects on different business processes and use cases which shall 
 | **Related Business Process** | \<AASM-BP.04\> |
 | **Use Cases Objective** | The user wants to add or delete the AAS content. |
 | **System Boundary** |
- |
 | **Precondition** | The user's user group is Admin, and the database system is operation. |
 | **Postcondition on success** | The web application may not be closed until these changes have also been changed in the database system. |
 | **Involved Roles** | User with role "Admin", GUI and database interface |
@@ -195,7 +192,6 @@ This section reflects on different business processes and use cases which shall 
 | **Related Business Process** | \<AASM-BP.04\> |
 | **Use Cases Objective** | The user wants to add or delete accounts. The user also wants to divide the accounts into user groups (Basic, Advanced and Admin). |
 | **System Boundary** |
- |
 | **Precondition** | The user's user group is Admin, and the database system is operation. |
 | **Postcondition on success** | The web application may not be closed until these changes have also been changed in the database system. |
 | **Involved Roles** | User with role "Admin", GUI and database interface |
@@ -206,10 +202,8 @@ This section reflects on different business processes and use cases which shall 
 | **Related Business Process**   | \<AASM-BP.05\>  |
 | **Use Cases Objective**   | The user searches for an asset to find it in the GUI or receives a notification that the asset is not present.  |
 | **System Boundary** |
- |
 | **Precondition** | Assets are successfully loaded |
 | **Postcondition on success** |
- |
 | **Involved Roles** | Any user, GUI and database interface |
 | **Triggering Event** | User enters search term into the search field |
 
@@ -218,10 +212,8 @@ This section reflects on different business processes and use cases which shall 
 | **Related Business Process**   | (\<AASM-BP.06\>) |
 | **Use Cases Objective**   | The user finds the asset and clicks on it for display purposes and further details.  |
 | **System Boundary** |
- |
 | **Precondition** | For a role-based access the current user role need to be validated.To view restricted data (based on user role) user may need to be logged in |
 | **Postcondition on success** |
- |
 | **Involved Roles** | Any user, GUI and database interface |
 | **Triggering Event** | User selects an Asset (by click) |
 
@@ -281,41 +273,19 @@ AAS Management is a web application and therefore only requires an Internet conn
 
 ## 1.7 User privilege Matrix
 
-|
- | **Basic** | **Advanced** | **Admin** |
-| --- | --- | --- |
+|| **Basic** | **Advanced** | **Admin** |
+| --- | --- | --- | --- |
 | Login | X | X | X |
 | Managing own account | X | X | X |
-| User management |
- |
- | X |
+| User management ||| X |
 | View Asset title | X | X | X |
-| View Asset details – Basic information:
-- ManufacturerName
-- Product Name
-- Product ID
+| View Asset details – Basic information: <ul><li>Manufacturer Name</li><li>Product Name</li><li>Product ID</li></ul>_Get-Calls at Core-Level, except Concept-Description_ | X | X | X |
+| View Asset details – Advanced information <ul><li>Picture</li><li>Technical Data</li></ul>_All Get-Calls at Deep-Level_ || X | X |
+| Download Asset files || X | X |
+| Administrate AAS Content ||| X |
+| PUT/POST/DELETE API-Calls ||| X |
 
-
-_Get-Calls at Core-Level, except Concept-Description_ | X | X | X |
-| View Asset details – Advanced information
-- Picture
-- Technical Data
-
-
-_All Get-Calls at Deep-Level_ |
- | X | X |
-| Download Asset files |
- | X | X |
-| Administrate AAS Content |
- |
- | X |
-| PUT/POST/DELETE API-Calls |
- |
- | X |
-
-
--
-
+## 1.8 Document information
 | Document author | Paul Brenner | 
 | --- | --- |
 | Created on | 17.10.2022 |
