@@ -1,17 +1,22 @@
 ### WIP!
 
-![](RackMultipart20230404-1-886fta_html_43026e2c2fe1a696.png)
 **Software Requirements Specification (SRS)**
 
 **Project: AAS-Management**
 
-**Customer:** Rentschler & Holder
- Rotebühlplatz 41
- 70178 Stuttgart
+**Customer:** Rentschler & Holder<br>
+Rotebühlplatz 41<br>
+70178 Stuttgart
 
-**Supplier:** Team 3 (Paul Brenner, Jonas Alexander Graubner, Mohaddeseh Tibashi, Selvana Dwi Ayunda, Luka Dominik Pavic)
- Rotebühlplatz 41
- 70178 Stuttgart
+**Supplier:** Team 3
+* Paul Brenner
+* Jonas Alexander Graubner
+* Mohaddeseh Tibashi
+* Selvana Dwi Ayunda
+* Luka Dominik Pavic
+
+Rotebühlplatz 41<br>
+70178 Stuttgart
 
 **Version 0.8**
 
@@ -21,62 +26,63 @@
 | --- | --- | --- | --- |
 | 0.1 | 17.10.2022 | Paul Brenner | Created |
 | 0.2 | 24.10.2022 | Paul Brenner | GUI Previews |
-| 0.3 | 30.10.2022 | Paul Brenner | Implemented Feedback Issue#13 (13#issuecomment-1294110210\_) |
+| 0.3 | 30.10.2022 | Paul Brenner | Implemented Feedback ([Issue#13](https://github.com/JoTec2002/TINF21C_AAS_Management/issues/13)) |
 | 0.4 | 30.10.2022 | Paul Brenner | Table of contents |
 | 0.5 | 08.11.2022 | Paul Brenner | Changes 1.4 Features and Layout |
 | 0.6 | 09.11.2022 | Paul Brenner | AASM-UC.04, AASM-UC.05 – Modification Involved Roles |
-| 0.7 | 09.11.2022 | Paul Brenner | Correction AASM-UC.07Update Team-Number |
-| 0.8 | 17.03.2022 | Paul Brenner | Add user privilege Matrix |
+| 0.7 | 09.11.2022 | Paul Brenner | Correction AASM-UC.07, Update Team-Number |
+| 0.8 | 17.03.2023 | Paul Brenner | Add user privilege Matrix |
+| 0.9 | 04.04.2023 | Paul Brenner | Creation of Markdown-Wiki |
 
 # Table of contents
 
-[Version History 2](#_Toc118818860)
+[Version History](#_Toc118818860)
 
-[Table of contents 2](#_Toc118818861)
+[Table of contents](#_Toc118818861)
 
-[1Concept and general conditions 3](#_Toc118818862)
+[1 Concept and general conditions](#_Toc118818862)
 
-[1.1Goal 3](#_Toc118818863)
+[1.1 Goal](#_Toc118818863)
 
-[1.2Product Environment 3](#_Toc118818864)
+[1.2 Product Environment](#_Toc118818864)
 
-[1.3Product Usage 3](#_Toc118818865)
+[1.3 Product Usage](#_Toc118818865)
 
-[1.3.1Business Process 3](#_Toc118818866)
+[1.3.1 Business Process](#_Toc118818866)
 
-[1.3.2Use Cases 6](#_Toc118818867)
+[1.3.2 Use Cases](#_Toc118818867)
 
-[1.4Features 9](#_Toc118818868)
+[1.4 Features](#_Toc118818868)
 
-[1.4.1/AASM-FX0/ GUI Components \<?\> 9](#_Toc118818869)
+[1.4.1 /AASM-FX0/ GUI Components \<?\>](#_Toc118818869)
 
-[1.4.2/AASM-F10/ Identity & Access Management 9](#_Toc118818870)
+[1.4.2 /AASM-F10/ Identity & Access Management](#_Toc118818870)
 
-[1.4.3/AASM-F20/ AAS content data management 9](#_Toc118818871)
+[1.4.3 /AASM-F20/ AAS content data management](#_Toc118818871)
 
-[1.4.4/AASM-F30/ Search functionalities 9](#_Toc118818872)
+[1.4.4 /AASM-F30/ Search functionalities](#_Toc118818872)
 
-[1.4.5/AASM-F40/ Rest-API Support \<tbd\> 9](#_Toc118818873)
+[1.4.5 /AASM-F40/ Rest-API Support \<tbd\>](#_Toc118818873)
 
-[1.4.6/AASM-F50/ Error Display 10](#_Toc118818874)
+[1.4.6 /AASM-F50/ Error Display](#_Toc118818874)
 
-[1.5Product Data 10](#_Toc118818875)
+[1.5 Product Data](#_Toc118818875)
 
-[1.5.1/AASM-D10/ MongoDB 10](#_Toc118818876)
+[1.5.1 /AASM-D10/ MongoDB](#_Toc118818876)
 
-[1.6Other Product Characteristics 10](#_Toc118818877)
+[1.6 Other Product Characteristics](#_Toc118818877)
 
-[1.6.1/AASM-NF10/ Usability 10](#_Toc118818878)
+[1.6.1 /AASM-NF10/ Usability](#_Toc118818878)
 
-[1.6.2/AASM-NF20/ Reliability 10](#_Toc118818879)
+[1.6.2 /AASM-NF20/ Reliability](#_Toc118818879)
 
-[1.6.3System Environment 10](#_Toc118818880)
+[1.6.3 System Environment](#_Toc118818880)
 
-[1.7Targetgroup 10](#_Toc118818881)
+[1.7 Targetgroup](#_Toc118818881)
 
-[Release / Approval 11](#_Toc118818882)
+[Release/Approval](#_Toc118818882)
 
-[2References 12](#_Toc118818883)
+[2 References](#_Toc118818883)
 
 #
 
