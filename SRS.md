@@ -104,10 +104,7 @@ This section reflects on different business processes and use cases which shall 
 | **Triggering Event** | The user opens the GUI and wants to log in his account. |
 | **Result** | The user is logged in to their account and the GUI has been customized based on the user's user group. |
 | **Involved Roles** | Any user, GUI and database interface |
-| **Implementation** | * Login button in top right corner
-* Opens Login window (username and password)
-* Login checks for user role
-* User interface according to user role (Admin: User-Management)|
+| **Implementation** | <ul><li>Login button in top right corner</li><li>Opens Login window (username and password)</li><li>Login checks for user role</li><li>Login checks for user role</li>User interface according to user role (Admin: User-Management)</ul>|
 
 ###
 
