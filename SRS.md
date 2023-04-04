@@ -1,8 +1,6 @@
 ![](RackMultipart20230404-1-886fta_html_43026e2c2fe1a696.png)
 
-**TINF21C, SWE I Praxisprojekt 2022**
-
-Software Requirements Specification (SRS)
+**Software Requirements Specification (SRS)**
 
 **Project: AAS-Management**
 
