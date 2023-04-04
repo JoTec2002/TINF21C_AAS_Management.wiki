@@ -104,7 +104,7 @@ This section reflects on different business processes and use cases which shall 
 | **Triggering Event** | The user opens the GUI and wants to log in his account. |
 | **Result** | The user is logged in to their account and the GUI has been customized based on the user's user group. |
 | **Involved Roles** | Any user, GUI and database interface |
-| **Implementation** | <ul><li>Login button in top right corner</li><li>Opens Login window (username and password)</li><li>Login checks for user role</li><li>Login checks for user role</li>User interface according to user role (Admin: User-Management)</ul>|
+| **Implementation** | <ul><li>Login button in top right corner</li><li>Opens Login window (username and password)</li><li>Login checks for user role</li><li>User interface according to user role (Admin: User-Management)</li></ul>|
 
 ###
 
@@ -121,17 +121,15 @@ This section reflects on different business processes and use cases which shall 
 | **Triggering Event** | The user wants to change his password and/or e-mail address. |
 | **Result** | The user changed the password and/or e-mail address. |
 | **Involved Roles** | Any user, GUI and database interface |
-| **Implementation** | ![Shape2](RackMultipart20230404-1-886fta_html_ff4821279cf43e4.gif) ![](RackMultipart20230404-1-886fta_html_7e1b053af530ae54.gif)
-- User is able to choose Settings in top right corner
-
- |
+| **Implementation** | <ul><li>User is able to choose Settings in top right corner</li</ul>|
 
 | **Nr. / ID** | \<AASM-BP.04\> | **Title:** Administration |
 | --- | --- | --- |
 | **Triggering Event** | The user – an admin – opens the GUI to administrate the AAS. |
 | **Result** | The user can delete and add AAS content and accounts. Moreover, classify accounts in user groups. |
 | **Involved Roles** | Admin, GUI and database interface |
-| **Implementation** | ![](RackMultipart20230404-1-886fta_html_32a01a9616aa03e9.gif)
+| **Implementation** | 
+
 - Logged-In user is provided with a settings option in top right corner (not for Basic Users)
 - Additional to above options \<AASM-BP.03\> user with the role "Admin" has the option "Manage users"
 - This option provides the creation and deletion of users, and changing the email and password for existing users
@@ -154,7 +152,6 @@ This section reflects on different business processes and use cases which shall 
 | **Related Business Process** | \<AASM-BP.01\> |
 | **Use Cases Objective** | User wants to log into account. |
 | **System Boundary** |
- |
 | **Precondition** | The user's combination of e-mail address and password are valid and stored in the database, and the database system is in operation. |
 | **Postcondition on success** | The web application shall not be closed until the user is logged in to his account and the user interface is customized according to the user group. |
 | **Involved Roles** | Any user, GUI and database interface |
