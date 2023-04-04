@@ -316,8 +316,6 @@ _All Get-Calls at Deep-Level_ |
 
 -
 
-| Document author | Paul Brenner | Created on | 04.04.2023 |
-| --- | --- | --- | --- |
-| Filename | TINF21C\_SRS\_Team\_3\_0v8.docx |
-| Number of pages |
- | Duale Hochschule Baden-Württemberg |
+| Document author | Paul Brenner |
+| Created on | 30.10.2022 |
+Duale Hochschule Baden-Württemberg
