@@ -97,7 +97,7 @@ This section reflects on different business processes and use cases which shall 
 
 ### 1.3.1 Business Process
 
-| **Nr. / ID** | \<AASM-BP.01\> | **Title** Log-In|
+| **Nr. / ID** | \<AASM-BP.01\> | **Title:** Log-In|
 | --- | --- | --- |
 | **Triggering Event** | The user opens the GUI and wants to log in his account. |
 | **Result** | The user is logged in to their account and the GUI has been customized based on the user's user group. |
@@ -112,15 +112,15 @@ This section reflects on different business processes and use cases which shall 
 ###
 
 
-| **Nr. / ID** | \<AASM-BP.02\> | **Title** | Log-Out |
-| --- | --- | --- | --- |
+| **Nr. / ID** | \<AASM-BP.02\> | **Title:** Log-Out |
+| --- | --- | --- |
 | **Triggering Event** | The user opens the GUI and wants to log out of his account. |
 | **Result** | The user is logged out of their account and the GUI has been customized. |
 | **Involved Roles** | Any user and GUI |
 | **Implementation** | … |
 
-| **Nr. / ID** | \<AASM-BP.03\> | **Title** | Managing own Account |
-| --- | --- | --- | --- |
+| **Nr. / ID** | \<AASM-BP.03\> | **Title:** Managing own Account |
+| --- | --- | --- |
 | **Triggering Event** | The user wants to change his password and/or e-mail address. |
 | **Result** | The user changed the password and/or e-mail address. |
 | **Involved Roles** | Any user, GUI and database interface |
@@ -129,8 +129,8 @@ This section reflects on different business processes and use cases which shall 
 
  |
 
-| **Nr. / ID** | \<AASM-BP.04\> | **Title** | Administration |
-| --- | --- | --- | --- |
+| **Nr. / ID** | \<AASM-BP.04\> | **Title:** Administration |
+| --- | --- | --- |
 | **Triggering Event** | The user – an admin – opens the GUI to administrate the AAS. |
 | **Result** | The user can delete and add AAS content and accounts. Moreover, classify accounts in user groups. |
 | **Involved Roles** | Admin, GUI and database interface |
@@ -141,8 +141,8 @@ This section reflects on different business processes and use cases which shall 
 - Furthermore, it provides a selection of the user role for each user (Dropdown-Menu)
  |
 
-| **Nr. / ID**   | \<AASM-BP.05\>  | **Title**   | Search for an asset  |
-| --- | --- | --- | --- |
+| **Nr. / ID**   | \<AASM-BP.05\>  | **Title:** Search for an asset  |
+| --- | --- | --- |
 | **Triggering Event**   | The user opens the GUI to find an existing Asset.   |
 | **Result**   | The user finds the Asset on GUI.  |
 | **Involved Roles**   | The user and GUI  |
@@ -152,8 +152,8 @@ This section reflects on different business processes and use cases which shall 
 
 ### 1.3.2 Use Cases
 
-| **Nr. / ID** | \<AASM-UC.01\> | **Title** | Log-In |
-| --- | --- | --- | --- |
+| **Nr. / ID** | \<AASM-UC.01\> | **Title:** Log-In |
+| --- | --- | --- |
 | **Related Business Process** | \<AASM-BP.01\> |
 | **Use Cases Objective** | User wants to log into account. |
 | **System Boundary** |
@@ -163,8 +163,8 @@ This section reflects on different business processes and use cases which shall 
 | **Involved Roles** | Any user, GUI and database interface |
 | **Triggering Event** | User opens the GUI and wants to log into user's account. |
 
-| **Nr. / ID** | \<AASM-UC.02\> | **Title** | Log-Out |
-| --- | --- | --- | --- |
+| **Nr. / ID** | \<AASM-UC.02\> | **Title:** Log-Out |
+| --- | --- | --- |
 | **Related Business Process** | \<AASM-BP.02\> |
 | **Use Cases Objective** | User wants to log out of his account. |
 | **System Boundary** |
@@ -174,8 +174,8 @@ This section reflects on different business processes and use cases which shall 
 | **Involved Roles** | Any user and GUI |
 | **Triggering Event** | User wants to log out of account. |
 
-| **Nr. / ID** | \<AASM-UC.03\> | **Title** | Managing own Account |
-| --- | --- | --- | --- |
+| **Nr. / ID** | \<AASM-UC.03\> | **Title:** Managing own Account |
+| --- | --- | --- |
 | **Related Business Process** | \<AASM-BP.03\> |
 | **Use Cases Objective** | The user wants to use the self-services for e-mail and password change to modify these components of the account. |
 | **System Boundary** |
@@ -185,8 +185,8 @@ This section reflects on different business processes and use cases which shall 
 | **Involved Roles** | Any user, GUI and database interface |
 | **Triggering Event** | User wants to change password and/or e-mail address. |
 
-| **Nr. / ID** | \<AASM-UC.04\> | **Title** | Administrate AAS content |
-| --- | --- | --- | --- |
+| **Nr. / ID** | \<AASM-UC.04\> | **Title:** Administrate AAS content |
+| --- | --- | --- |
 | **Related Business Process** | \<AASM-BP.04\> |
 | **Use Cases Objective** | The user wants to add or delete the AAS content. |
 | **System Boundary** |
@@ -196,8 +196,8 @@ This section reflects on different business processes and use cases which shall 
 | **Involved Roles** | User with role "Admin", GUI and database interface |
 | **Triggering Event** | User wants to add or delete the AAS content and accounts or divide the accounts into user groups. |
 
-| **Nr. / ID** | \<AASM-UC.05\> | **Title** | Administrate Accounts |
-| --- | --- | --- | --- |
+| **Nr. / ID** | \<AASM-UC.05\> | **Title:** Administrate Accounts |
+| --- | --- | --- |
 | **Related Business Process** | \<AASM-BP.04\> |
 | **Use Cases Objective** | The user wants to add or delete accounts. The user also wants to divide the accounts into user groups (Basic, Advanced and Admin). |
 | **System Boundary** |
@@ -207,8 +207,8 @@ This section reflects on different business processes and use cases which shall 
 | **Involved Roles** | User with role "Admin", GUI and database interface |
 | **Triggering Event** | User wants to add or delete the AAS content and accounts or divide the accounts into user groups. |
 
-| **Nr. / ID**   | \<AASM-UC.06\>  | **Title**   | Find asset   |
-| --- | --- | --- | --- |
+| **Nr. / ID**   | \<AASM-UC.06\>  | **Title:** Find asset   |
+| --- | --- | --- |
 | **Related Business Process**   | \<AASM-BP.05\>  |
 | **Use Cases Objective**   | The user searches for an asset to find it in the GUI or receives a notification that the asset is not present.  |
 | **System Boundary** |
@@ -219,8 +219,8 @@ This section reflects on different business processes and use cases which shall 
 | **Involved Roles** | Any user, GUI and database interface |
 | **Triggering Event** | User enters search term into the search field |
 
-| **Nr. / ID**   | \<AASM-UC.07\>  | **Title**   | Display asset   |
-| --- | --- | --- | --- |
+| **Nr. / ID**   | \<AASM-UC.07\>  | **Title:** Display asset   |
+| --- | --- | --- |
 | **Related Business Process**   | (\<AASM-BP.06\>) |
 | **Use Cases Objective**   | The user finds the asset and clicks on it for display purposes and further details.  |
 | **System Boundary** |
@@ -289,7 +289,7 @@ AAS Management is a web application and therefore only requires an Internet conn
 
 |
  | **Basic** | **Advanced** | **Admin** |
-| --- | --- | --- | --- |
+| --- | --- | --- |
 | Login | X | X | X |
 | Managing own account | X | X | X |
 | User management |
