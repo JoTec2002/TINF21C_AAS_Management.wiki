@@ -1,5 +1,4 @@
 ![](RackMultipart20230404-1-886fta_html_43026e2c2fe1a696.png)
-
 **Software Requirements Specification (SRS)**
 
 **Project: AAS-Management**
@@ -99,7 +98,7 @@ This section reflects on different business processes and use cases which shall 
 ### 1.3.1 Business Process
 
 | **Nr. / ID** | \<AASM-BP.01\> | **Title** Log-In|
-| --- | --- | --- | --- |
+| --- | --- | --- |
 | **Triggering Event** | The user opens the GUI and wants to log in his account. |
 | **Result** | The user is logged in to their account and the GUI has been customized based on the user's user group. |
 | **Involved Roles** | Any user, GUI and database interface |
