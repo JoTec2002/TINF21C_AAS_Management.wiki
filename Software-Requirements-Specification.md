@@ -291,7 +291,7 @@ AAS Management is a web application and therefore only requires an Internet conn
 | Administrate AAS Content ||| X |
 | PUT/POST/DELETE API-Calls ||| X |
 
-## Document information
+# Document information
 | Document author | Paul Brenner | 
 | --- | --- |
 | Created on | 17.10.2022 |
