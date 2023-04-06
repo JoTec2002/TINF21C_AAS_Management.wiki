@@ -1,5 +1,3 @@
-### WIP!
-
 **Software Requirements Specification (SRS)**
 
 **Project: AAS-Management**
@@ -18,7 +16,7 @@ Rotebühlplatz 41<br>
 Rotebühlplatz 41<br>
 70178 Stuttgart
 
-**Version 0.8**
+**Version 0.9**
 
 # Version History
 
