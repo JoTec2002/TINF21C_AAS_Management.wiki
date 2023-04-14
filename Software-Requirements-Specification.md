@@ -229,9 +229,7 @@ The GUI has a home page where the user can browse the package explorer with AAS 
 
 ### 1.4.2 /AASM-F10/ Identity & Access Management
 
-![](RackMultipart20230404-1-886fta_html_c8a60605787b68ef.png)
-
-_Figure 1 Settings Admin - v0.1_
+[User Management - Settings Admin v0.1](https://github.com/JoTec2002/TINF21C_AAS_Management/blob/ba7dd63bb85c359e5587e17c2dc75025c6701bfa/PROJECT/SRS/PicturesWiki/SWE_Settings_Admin_v0.1.png)
 
 The web application shall have centralized management of identities and access permissions, with role-based access rights. The web application shall have functions for authentication and authorization of users and a self-service for users such as email and password change.
 
