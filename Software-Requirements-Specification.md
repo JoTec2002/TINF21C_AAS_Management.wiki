@@ -228,7 +228,7 @@ This section reflects on different business processes and use cases which shall 
 The GUI has a home page where the user can browse the package explorer with AAS content and log in to an account. When the user logs in, he gets access to a customized package explorer with an extension of more functions and dynamically customized content depending on the user's user group.
 
 ### 1.4.2 /AASM-F10/ Identity & Access Management
-![](PROJECT/SRS/PicturesWiki/SWE_Settings_Admin_v0.1.png)
+![](https://github.com/JoTec2002/TINF21C_AAS_Management/blob/1f19e999c71d688ef4f44e9d2d703460c2703ca5/PROJECT/SRS/PicturesWiki/SWE_Settings_Admin_v0.1.png)
 _User Management - Settings Admin v0.1_
 
 The web application shall have centralized management of identities and access permissions, with role-based access rights. The web application shall have functions for authentication and authorization of users and a self-service for users such as email and password change.
