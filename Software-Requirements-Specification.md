@@ -160,6 +160,7 @@ This section reflects on different business processes and use cases which shall 
 | **Postcondition on success** | The web application shall not be closed until the user is logged in to his account and the user interface is customized according to the user group. |
 | **Involved Roles** | Any user, GUI and database interface |
 | **Triggering Event** | User opens the GUI and wants to log into user's account. |
+
 ![](https://github.com/JoTec2002/TINF21C_AAS_Management/blob/6ca0c53288f6e67021cd481ccee6a2cc53f83ba5/PROJECT/SRS/PicturesWiki/Login_v0.1.png)
 
 | **Nr. / ID** | \<AASM-UC.02\> | **Title:** Log-Out |
