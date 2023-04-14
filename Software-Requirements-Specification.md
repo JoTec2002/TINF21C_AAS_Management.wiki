@@ -162,6 +162,11 @@ This section reflects on different business processes and use cases which shall 
 | **Triggering Event** | User opens the GUI and wants to log into user's account. |
 
 ![](https://github.com/JoTec2002/TINF21C_AAS_Management/blob/6ca0c53288f6e67021cd481ccee6a2cc53f83ba5/PROJECT/SRS/PicturesWiki/Login_v0.1.png)
+_Login Button_
+![](https://github.com/JoTec2002/TINF21C_AAS_Management/blob/a3cf835b1ba901430d16089037071c83d49dc254/PROJECT/SRS/PicturesWiki/LoginCredentials_v0.1.png)
+_Input Dialoge for User Credentials_
+![](https://github.com/JoTec2002/TINF21C_AAS_Management/blob/275df4852b4419166a7e875f4157720efbe53e15/PROJECT/SRS/PicturesWiki/LoginSuccessful_v0.1.png)
+_Login Successful_
 
 | **Nr. / ID** | \<AASM-UC.02\> | **Title:** Log-Out |
 | --- | --- | --- |
