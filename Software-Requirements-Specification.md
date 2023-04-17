@@ -16,7 +16,7 @@ Rotebühlplatz 41<br>
 Rotebühlplatz 41<br>
 70178 Stuttgart
 
-**Version 0.9**
+**Version 0.10**
 
 # Version History
 
@@ -46,12 +46,22 @@ The goal of this project is to develop a web application that acts as a manageme
 
 The AAS is a concept of the Industrie 4.0 platform for the standardized implementation of "Industrie 4.0 components", consisting of the digital twin in the form of the AAS and the associated physical object (the asset). This makes it possible in industry to provide digital twins that can be shared and combined across manufacturers and accessed via standardized interfaces.
 
+## 1.3 System Environment
+### 1.3.1 General
+
+AAS Management is a web application and therefore only requires an Internet connection and an installed web browser on the computer work.
+
+### 1.3.2 Product Data - /AASM-D10/ MongoDB
+The web application should enable persistent data storage with MongoDB as the database management system used.
+
+MongoDB is hosted on a Synology NAS using Ubuntu 22.4 and MongoDB Version 4
+
 # 2 Use Cases
 
-## 2.1 Login
+## 2.1 UC01 Login
 
-| **Nr. / ID** | \<AASM-UC.01\> | **Title:** Log-In |
-| --- | --- | --- |
+| **Nr. / ID** | \<AASM-UC.01\> |
+| --- | --- |
 | **Related Business Process** | \<AASM-BP.01\> |
 | **Use Cases Objective** | User wants to log into account. |
 | **System Boundary** |
@@ -62,14 +72,17 @@ The AAS is a concept of the Industrie 4.0 platform for the standardized implemen
 
 ![](https://github.com/JoTec2002/TINF21C_AAS_Management/blob/6ca0c53288f6e67021cd481ccee6a2cc53f83ba5/PROJECT/SRS/PicturesWiki/Login_v0.1.png)
 _Login Button_
-![](https://github.com/JoTec2002/TINF21C_AAS_Management/blob/a3cf835b1ba901430d16089037071c83d49dc254/PROJECT/SRS/PicturesWiki/LoginCredentials_v0.1.png)
+
+<img src="https://github.com/JoTec2002/TINF21C_AAS_Management/blob/a3cf835b1ba901430d16089037071c83d49dc254/PROJECT/SRS/PicturesWiki/LoginCredentials_v0.1.png"  width="50%" height="50%">
+
 _Input Dialoge for User Credentials_
+
 ![](https://github.com/JoTec2002/TINF21C_AAS_Management/blob/275df4852b4419166a7e875f4157720efbe53e15/PROJECT/SRS/PicturesWiki/LoginSuccessful_v0.1.png)
 _Login Successful_
 
-## 2.2 Logout
-| **Nr. / ID** | \<AASM-UC.02\> | **Title:** Log-Out |
-| --- | --- | --- |
+## 2.2 UC02 Logout
+| **Nr. / ID** | \<AASM-UC.02\> |
+| --- | --- |
 | **Related Business Process** | \<AASM-BP.02\> |
 | **Use Cases Objective** | User wants to log out of his account. |
 | **System Boundary** |
@@ -78,9 +91,9 @@ _Login Successful_
 | **Involved Roles** | Any user and GUI |
 | **Triggering Event** | User wants to log out of account. |
 
-## 2.3 Managing own Account
-| **Nr. / ID** | \<AASM-UC.03\> | **Title:** Managing own Account |
-| --- | --- | --- |
+## 2.3 UC03 Managing own Account
+| **Nr. / ID** | \<AASM-UC.03\> |
+| --- | --- |
 | **Related Business Process** | \<AASM-BP.03\> |
 | **Use Cases Objective** | The user wants to use the self-services for e-mail and password change to modify these components of the account. |
 | **System Boundary** |
@@ -89,9 +102,9 @@ _Login Successful_
 | **Involved Roles** | Any user, GUI and database interface |
 | **Triggering Event** | User wants to change password and/or e-mail address. |
 
-## 2.4 Administrate AAS content
-| **Nr. / ID** | \<AASM-UC.04\> | **Title:** Administrate AAS content |
-| --- | --- | --- |
+## 2.4 UC04 Administrate AAS content
+| **Nr. / ID** | \<AASM-UC.04\> |
+| --- | --- |
 | **Related Business Process** | \<AASM-BP.04\> |
 | **Use Cases Objective** | The user wants to add or delete the AAS content. |
 | **System Boundary** |
@@ -100,9 +113,9 @@ _Login Successful_
 | **Involved Roles** | User with role "Admin", GUI and database interface |
 | **Triggering Event** | User wants to add or delete the AAS content and accounts or divide the accounts into user groups. |
 
-## 2.5 Administrate Accounts
-| **Nr. / ID** | \<AASM-UC.05\> | **Title:** Administrate Accounts |
-| --- | --- | --- |
+## 2.5 UC05 Administrate Accounts
+| **Nr. / ID** | \<AASM-UC.05\> |
+| --- | --- |
 | **Related Business Process** | \<AASM-BP.04\> |
 | **Use Cases Objective** | The user wants to add or delete accounts. The user also wants to divide the accounts into user groups (Basic, Advanced and Admin). |
 | **System Boundary** |
@@ -111,9 +124,9 @@ _Login Successful_
 | **Involved Roles** | User with role "Admin", GUI and database interface |
 | **Triggering Event** | User wants to add or delete the AAS content and accounts or divide the accounts into user groups. |
 
-## 2.6 Find asset
-| **Nr. / ID**   | \<AASM-UC.06\>  | **Title:** Find asset   |
-| --- | --- | --- |
+## 2.6 UC06 Find asset
+| **Nr. / ID**   | \<AASM-UC.06\>  |
+| --- | --- |
 | **Related Business Process**   | \<AASM-BP.05\>  |
 | **Use Cases Objective**   | The user searches for an asset to find it in the GUI or receives a notification that the asset is not present.  |
 | **System Boundary** |
@@ -122,9 +135,9 @@ _Login Successful_
 | **Involved Roles** | Any user, GUI and database interface |
 | **Triggering Event** | User enters search term into the search field |
 
-## 2.7 Display asset
-| **Nr. / ID**   | \<AASM-UC.07\>  | **Title:** Display asset   |
-| --- | --- | --- |
+## 2.7 UC07 Display asset
+| **Nr. / ID**   | \<AASM-UC.07\>  |
+| --- | --- |
 | **Related Business Process**   | (\<AASM-BP.06\>) |
 | **Use Cases Objective**   | The user finds the asset and clicks on it for display purposes and further details.  |
 | **System Boundary** |
@@ -133,29 +146,15 @@ _Login Successful_
 | **Involved Roles** | Any user, GUI and database interface |
 | **Triggering Event** | User selects an Asset (by click) |
 
-## 1.5 Non-functional Requirements
+# 3 Non-functional Requirements
 
-### 1.5.1 /AASM-NF10/ Usability
+## 3.1 /AASM-NF10/ Usability
 
 Usability is to be ensured by a simple layout and by a human-centered interface. It should be clear and easy to use so that the user can achieve the objectives efficiently and satisfactorily.
 
-### 1.6.2 /AASM-NF20/ Reliability
+## 3.2 /AASM-NF20/ Reliability
 
 Reliability is to be ensured by a responsive GUI with high error tolerance and a database with accurate and consistent data.
-
-### 1.6.3 System Environment
-
-AAS Management is a web application and therefore only requires an Internet connection and an installed web browser on the computer work.
-
-## 1.6 Product Data
-
-The following lists the data structures of the web application.
-
-### 1.6.1 /AASM-D10/ MongoDB
-
-The web application should enable persistent data storage with MongoDB as the database management system used.
-
-MongoDB is hosted on a Synology NAS using Ubuntu 22.4 and MongoDB Version 4
 
 ## 1.5 Features
 
