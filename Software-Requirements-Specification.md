@@ -1,21 +1,3 @@
-**Software Requirements Specification (SRS)**
-
-**Project: AAS-Management**
-
-**Customer:** Rentschler & Holder<br>
-Rotebühlplatz 41<br>
-70178 Stuttgart
-
-**Supplier:** Team 3
-* Paul Brenner
-* Jonas Alexander Graubner
-* Mohaddeseh Tibashi
-* Selvana Dwi Ayunda
-* Luka Dominik Pavic
-
-Rotebühlplatz 41<br>
-70178 Stuttgart
-
 **Version 0.10**
 
 # Version History
