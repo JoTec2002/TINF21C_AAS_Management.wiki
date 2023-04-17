@@ -128,46 +128,45 @@ _Login Successful_
 | **Involved Roles** | Any user, GUI and database interface |
 | **Triggering Event** | User selects an Asset (by click) |
 
-# 3 Non-functional Requirements
+# 3 Features
 
-## 3.1 /AASM-NF10/ Usability
-
-Usability is to be ensured by a simple layout and by a human-centered interface. It should be clear and easy to use so that the user can achieve the objectives efficiently and satisfactorily.
-
-## 3.2 /AASM-NF20/ Reliability
-
-Reliability is to be ensured by a responsive GUI with high error tolerance and a database with accurate and consistent data.
-
-## 1.5 Features
-
-### 1.5.1 /AASM-FX0/ GUI Components \<?\>
+## 3.1 /AASM-FX0/ GUI Components
 
 The GUI has a home page where the user can browse the package explorer with AAS content and log in to an account. When the user logs in, he gets access to a customized package explorer with an extension of more functions and dynamically customized content depending on the user's user group.
 
-### 1.5.2 /AASM-F10/ Identity & Access Management
+## 3.2 /AASM-F10/ Identity & Access Management
 ![](https://github.com/JoTec2002/TINF21C_AAS_Management/blob/1f19e999c71d688ef4f44e9d2d703460c2703ca5/PROJECT/SRS/PicturesWiki/SWE_Settings_Admin_v0.1.png)
 _User Management - Settings Admin v0.1_
 
 The web application shall have centralized management of identities and access permissions, with role-based access rights. The web application shall have functions for authentication and authorization of users and a self-service for users such as email and password change.
 
-### 1.5.3 /AASM-F20/ AAS content data management
+## 3.3 /AASM-F20/ AAS content data management
 
 The user (more precisely the user with the role of Admin) has the possibility to upload and delete AAS content. The content to be uploaded is in a file format.
 
-### 1.5.4 /AASM-F30/ Search functionalities
+## 3.4 /AASM-F30/ Search functionalities
 
 The user should be able to effectively find desired AAS content using search functions. The user should be able to effectively find the desired content of the AAS using search functions.
 
-### 1.5.5 /AASM-F40/ Rest-API Support \<tbd\>
+## 3.5 /AASM-F40/ Rest-API Support
 
 The software shall support the Rest-API standard for communication between the client and database system.
 
-### 1.5.6 /AASM-F50/ Error Display
+## 3.6 /AASM-F50/ Error Display
 
 The software should check whether an error has occurred. If an error occurs, the user should receive an easily readable and understandable error message.
 
+# 4 Other product Characteristics
 
-## 1.7 User privilege Matrix
+## 4.1 /AASM-NF10/ Usability
+
+Usability is to be ensured by a simple layout and by a human-centered interface. It should be clear and easy to use so that the user can achieve the objectives efficiently and satisfactorily.
+
+## 4.2 /AASM-NF20/ Reliability
+
+Reliability is to be ensured by a responsive GUI with high error tolerance and a database with accurate and consistent data.
+
+# 5 User privilege Matrix
 
 || **Basic** | **Advanced** | **Admin** |
 | --- | --- | --- | --- |
