@@ -184,6 +184,11 @@ The software shall support the Rest-API standard for communication between the c
 
 The software should check whether an error has occurred. If an error occurs, the user should receive an easily readable and understandable error message.
 
+## 3.7 /AASM-F60/ MongoDB Integration
+The web application should enable persistent data storage with MongoDB as the database management system used.
+MongoDB is hosted on a Synology NAS using Ubuntu 22.4 and MongoDB Version 4
+
+
 # 4 Other product Characteristics
 
 ## 4.1 /AASM-NF10/ Usability
