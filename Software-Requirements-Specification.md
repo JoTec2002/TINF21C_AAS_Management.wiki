@@ -186,28 +186,12 @@ The software shall support the V3 Rest-API spezified in https://v3.admin-shell-i
 
 The software should check whether an error has occurred. If an error occurs, the user should receive an easily readable and understandable error message.
 
-## 3.2 Backend
-
-### 3.2.1 /AASM-F60/ MongoDB Integration
-
-For Persisten Storage.
-
-### 3.2.2 /AASM-F70/ Role Management
-
-Filters what each role can see and which user has which role.
-
-### 3.2.3 Read / Write AASX files
-
-Server has to manage all AASX files
-
-### 3.2.4 API 
-
-Server has to provide Asset Administration Shell API (V3)
+## 3.7 /AASM-F60/ MongoDB Integration
+The web application should enable persistent data storage with MongoDB as the database management system used.
+MongoDB is hosted on a Synology NAS using Ubuntu 22.4 and MongoDB Version 4
 
 
-# 4 Non Functional Requirements
-
-## 4.1 Frontend
+# 4 Other product Characteristics
 
 ### 4.1.1 /AASM-NF10/ Usability
 
