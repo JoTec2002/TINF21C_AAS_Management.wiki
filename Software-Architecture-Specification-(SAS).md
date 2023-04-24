@@ -25,7 +25,7 @@
   * [5.1 MOD01 MongoDB](#51-mod01-mongodb)
   * [5.2MOD02 Backend API](#52mod02-backend-api)
   * [5.3MOD03 Web Application](#53mod03-web-application)
-- [6Technical Concepts](#6technical-concepts)
+- [6 Technical Concepts](#6technical-concepts)
 
 
 # 1 Introduction

@@ -156,43 +156,74 @@ _Login Successful_
 | **Involved Roles** | Any user, GUI and database interface |
 | **Triggering Event** | User selects an Asset (by click) |
 
-# 3 Features
+# 3 Functional Requirements
 
-## 3.1 /AASM-FX0/ GUI Components
+## 3.1 Frontend
+
+### 3.1.1 /AASM-FX0/ GUI Components
 
 The GUI has a home page where the user can browse the package explorer with AAS content and log in to an account. When the user logs in, he gets access to a customized package explorer with an extension of more functions and dynamically customized content depending on the user's user group.
 
-## 3.2 /AASM-F10/ Identity & Access Management
+### 3.1.2 /AASM-F10/ Identity & Access Management
 ![](https://github.com/JoTec2002/TINF21C_AAS_Management/blob/1f19e999c71d688ef4f44e9d2d703460c2703ca5/PROJECT/SRS/PicturesWiki/SWE_Settings_Admin_v0.1.png)
 _User Management - Settings Admin v0.1_
 
 The web application shall have centralized management of identities and access permissions, with role-based access rights. The web application shall have functions for authentication and authorization of users and a self-service for users such as email and password change.
 
-## 3.3 /AASM-F20/ AAS content data management
+### 3.1.3 /AASM-F20/ AAS content data management
 
-The user (more precisely the user with the role of Admin) has the possibility to upload and delete AAS content. The content to be uploaded is in a file format.
+The user (more precisely the user with the role of Admin) has the possibility to upload and delete AAS content. The content to be uploaded is in .aasx file format.
 
-## 3.4 /AASM-F30/ Search functionalities
+### 3.1.4 /AASM-F30/ Search functionalities
 
 The user should be able to effectively find desired AAS content using search functions. The user should be able to effectively find the desired content of the AAS using search functions.
 
-## 3.5 /AASM-F40/ Rest-API Support
+### 3.1.5 /AASM-F40/ Rest-API Support
 
-The software shall support the Rest-API standard for communication between the client and database system.
+The software shall support the V3 Rest-API spezified in https://v3.admin-shell-io.com/swagger/index.html standard for communication between the client and database system.
 
-## 3.6 /AASM-F50/ Error Display
+### 3.1.6 /AASM-F50/ Error Display
 
 The software should check whether an error has occurred. If an error occurs, the user should receive an easily readable and understandable error message.
 
-# 4 Other product Characteristics
+## 3.2 Backend
 
-## 4.1 /AASM-NF10/ Usability
+### 3.2.1 /AASM-F60/ MongoDB Integration
+
+For Persisten Storage.
+
+### 3.2.2 /AASM-F70/ Role Management
+
+Filters what each role can see and which user has which role.
+
+### 3.2.3 Read / Write AASX files
+
+Server has to manage all AASX files
+
+### 3.2.4 API 
+
+Server has to provide Asset Administration Shell API (V3)
+
+
+# 4 Non Functional Requirements
+
+## 4.1 Frontend
+
+### 4.1.1 /AASM-NF10/ Usability
 
 Usability is to be ensured by a simple layout and by a human-centered interface. It should be clear and easy to use so that the user can achieve the objectives efficiently and satisfactorily.
 
-## 4.2 /AASM-NF20/ Reliability
+### 4.1.2 /AASM-NF20/ Reliability
 
 Reliability is to be ensured by a responsive GUI with high error tolerance and a database with accurate and consistent data.
+
+### 4.1.3 /AASM-NF30/  Performance
+
+Fast interface
+
+### 4.1.4 /AASM-NF40/ License
+
+License
 
 # 5 User privilege Matrix
 
@@ -207,6 +238,27 @@ Reliability is to be ensured by a responsive GUI with high error tolerance and a
 | Download Asset files || X | X |
 | Administrate AAS Content ||| X |
 | PUT/POST/DELETE API-Calls ||| X |
+
+## 5.1 Security Roles
+
+Deny > Allow
+
+### 5.1.1 Role 0
+
+Deny Accses to Security Asset Submodels for all useres except the admin role 
+
+### 5.1.2 Role 1
+
+Gives the Advanced user the ability to use the complete API
+
+### 5.1.3 Role 2
+
+Gives the Admin user the ability to use the complete API
+
+### 5.1.4 Role 3
+
+Gives the basic user the ability to accses the submodels with the semantic Id https://www.hsu-hh.de/aut/aas/identification or the semantic id https://www.hsu-hh.de/aut/aas/nameplate
+
 
 # Document information
 | Document author | Paul Brenner | 
