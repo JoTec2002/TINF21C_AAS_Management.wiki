@@ -116,12 +116,13 @@ _Login Successful_
 ## 2.7 UC07 Display asset
 | **Nr. / ID**   | \<AASM-UC.07\>  |
 | --- | --- |
-| **Use Cases Objective**   | The user finds the asset and clicks on it for display purposes and further details.  |
+| **Use Cases Objective**   | The user finds the asset and clicks on it for display purposes and further details. |
 | **System Boundary** |
-| **Precondition** | For a role-based access the current user role need to be validated.To view restricted data (based on user role) user may need to be logged in |
+| **Precondition** | For a role-based access the current user role need to be validated. To view restricted data (based on user role) user may need to be logged in. |
 | **Postcondition on success** |
 | **Involved Roles** | Any user, GUI and database interface |
 | **Triggering Event** | User selects an Asset (by click) |
+![](https://github.com/JoTec2002/TINF21C_AAS_Management/blob/d46b6052c5e570c3d910aa3f13199b2addca9c54/PROJECT/SRS/PicturesWiki/DisplayAsset.png)
 
 # 3 Functional Requirements
 
