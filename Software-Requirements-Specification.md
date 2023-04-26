@@ -241,7 +241,6 @@ Security role informations are stored in the "myAASwithGlobalSecurityMetaModel".
 
 ![](https://github.com/JoTec2002/TINF21C_AAS_Management/blob/e0dd294557b8eec0a0f2545c9a208505c2ebf3fe/PROJECT/SRS/PicturesWiki/AASSecurityModel.png)
 
-In this context, the hierarchy Deny > Allow is applied.
 
 ### 5.1.1 Role 0
 
