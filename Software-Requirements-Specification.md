@@ -160,33 +160,38 @@ _Login Successful_
 
 ## 3.1 Frontend
 
-### 3.1.1 /AASM-FX0/ GUI Components
+### 3.1.1 /AASM-REQ1/ GUI Components
 
 The GUI has a home page where the user can browse the package explorer with AAS content and log in to an account. When the user logs in, he gets access to a customized package explorer with an extension of more functions and dynamically customized content depending on the user's user group.
 
-### 3.1.2 /AASM-F10/ Identity & Access Management
-![](https://github.com/JoTec2002/TINF21C_AAS_Management/blob/1f19e999c71d688ef4f44e9d2d703460c2703ca5/PROJECT/SRS/PicturesWiki/SWE_Settings_Admin_v0.1.png)
-_User Management - Settings Admin v0.1_
+### 3.1.2 /AASM-REQ2/ Identity & Access Management
+![](https://github.com/JoTec2002/TINF21C_AAS_Management/blob/f2ceb1dee6289082a60577cd83104bc629080fcf/PROJECT/SRS/PicturesWiki/UserManagement.png)
+
+_User Management - Settings Admin v0.2_
+
+![](https://github.com/JoTec2002/TINF21C_AAS_Management/blob/f2ceb1dee6289082a60577cd83104bc629080fcf/PROJECT/SRS/PicturesWiki/AddUser.png)
+
+_User Management - Add user v0.2_
 
 The web application shall have centralized management of identities and access permissions, with role-based access rights. The web application shall have functions for authentication and authorization of users and a self-service for users such as email and password change.
 
-### 3.1.3 /AASM-F20/ AAS content data management
+### 3.1.3 /AASM-REQ3/ AAS content data management
 
 The user (more precisely the user with the role of Admin) has the possibility to upload and delete AAS content. The content to be uploaded is in .aasx file format.
 
-### 3.1.4 /AASM-F30/ Search functionalities
+### 3.1.4 /AASM-REQ4/ Search functionalities
 
 The user should be able to effectively find desired AAS content using search functions. The user should be able to effectively find the desired content of the AAS using search functions.
 
-### 3.1.5 /AASM-F40/ Rest-API Support
+### 3.1.5 /AASM-REQ5/ Rest-API Support
 
 The software shall support the V3 Rest-API spezified in https://v3.admin-shell-io.com/swagger/index.html standard for communication between the client and database system.
 
-### 3.1.6 /AASM-F50/ Error Display
+### 3.1.6 /AASM-REQ6/ Error Display
 
 The software should check whether an error has occurred. If an error occurs, the user should receive an easily readable and understandable error message.
 
-## 3.7 /AASM-F60/ MongoDB Integration
+### 3.7 /AASM-REQ7/ MongoDB Integration
 The web application should enable persistent data storage with MongoDB as the database management system used.
 MongoDB is hosted on a Synology NAS using Ubuntu 22.4 and MongoDB Version 4
 
