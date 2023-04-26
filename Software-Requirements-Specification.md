@@ -122,6 +122,7 @@ _Login Successful_
 | **Postcondition on success** |
 | **Involved Roles** | Any user, GUI and database interface |
 | **Triggering Event** | User selects an Asset (by click) |
+
 ![](https://github.com/JoTec2002/TINF21C_AAS_Management/blob/d46b6052c5e570c3d910aa3f13199b2addca9c54/PROJECT/SRS/PicturesWiki/DisplayAsset.png)
 
 # 3 Functional Requirements
