@@ -1,4 +1,4 @@
-**Version 0.10**
+**Version 0.11**
 
 # Version History
 
@@ -14,35 +14,9 @@
 | 0.8 | 17.03.2023 | Paul Brenner | Add user privilege Matrix |
 | 0.9 | 04.04.2023 | Paul Brenner | Creation of Markdown-Wiki |
 | 0.10 | 17.04.2023 | Paul Brenner | Remove Business Processes, general improvements |
+| 0.11 | 17.04.2023 | Paul Brenner | Fixed Requirements, create Use Case Add/Edit Asset |
 # Table of contents
-- [Version History](#version-history)
-- [Table of contents](#table-of-contents)
-- [1 Concept and general conditions](#1-concept-and-general-conditions)
-  * [1.1 Goal](#11-goal)
-  * [1.2 Product Environment](#12-product-environment)
-  * [1.3 System Environment](#13-system-environment)
-    + [1.3.1 General](#131-general)
-    + [1.3.2 Product Data - /AASM-D10/ MongoDB](#132-product-data----aasm-d10--mongodb)
-- [2 Use Cases](#2-use-cases)
-  * [2.1 UC01 Login](#21-uc01-login)
-  * [2.2 UC02 Logout](#22-uc02-logout)
-  * [2.3 UC03 Managing own Account](#23-uc03-managing-own-account)
-  * [2.4 UC04 Administrate AAS content](#24-uc04-administrate-aas-content)
-  * [2.5 UC05 Administrate Accounts](#25-uc05-administrate-accounts)
-  * [2.6 UC06 Find asset](#26-uc06-find-asset)
-  * [2.7 UC07 Display asset](#27-uc07-display-asset)
-- [3 Features](#3-features)
-  * [3.1 /AASM-FX0/ GUI Components](#31--aasm-fx0--gui-components)
-  * [3.2 /AASM-F10/ Identity & Access Management](#32--aasm-f10--identity---access-management)
-  * [3.3 /AASM-F20/ AAS content data management](#33--aasm-f20--aas-content-data-management)
-  * [3.4 /AASM-F30/ Search functionalities](#34--aasm-f30--search-functionalities)
-  * [3.5 /AASM-F40/ Rest-API Support](#35--aasm-f40--rest-api-support)
-  * [3.6 /AASM-F50/ Error Display](#36--aasm-f50--error-display)
-- [4 Other product Characteristics](#4-other-product-characteristics)
-  * [4.1 /AASM-NF10/ Usability](#41--aasm-nf10--usability)
-  * [4.2 /AASM-NF20/ Reliability](#42--aasm-nf20--reliability)
-- [5 User privilege Matrix](#5-user-privilege-matrix)
-- [Document information](#document-information)
+
 
 # 1 Concept and general conditions
 
@@ -72,7 +46,6 @@ MongoDB is hosted on a Synology NAS using Ubuntu 22.4 and MongoDB Version 4
 
 | **Nr. / ID** | \<AASM-UC.01\> |
 | --- | --- |
-| **Related Business Process** | \<AASM-BP.01\> |
 | **Use Cases Objective** | User wants to log into account. |
 | **System Boundary** |
 | **Precondition** | The user's combination of e-mail address and password are valid and stored in the database, and the database system is in operation. |
@@ -93,7 +66,6 @@ _Login Successful_
 ## 2.2 UC02 Logout
 | **Nr. / ID** | \<AASM-UC.02\> |
 | --- | --- |
-| **Related Business Process** | \<AASM-BP.02\> |
 | **Use Cases Objective** | User wants to log out of his account. |
 | **System Boundary** |
 | **Precondition** | User is already logged in. |
@@ -104,7 +76,6 @@ _Login Successful_
 ## 2.3 UC03 Managing own Account
 | **Nr. / ID** | \<AASM-UC.03\> |
 | --- | --- |
-| **Related Business Process** | \<AASM-BP.03\> |
 | **Use Cases Objective** | The user wants to use the self-services for e-mail and password change to modify these components of the account. |
 | **System Boundary** |
 | **Precondition** | The user is already logged in, has the current password of the account and the database system is running. |
@@ -115,29 +86,26 @@ _Login Successful_
 ## 2.4 UC04 Administrate AAS content
 | **Nr. / ID** | \<AASM-UC.04\> |
 | --- | --- |
-| **Related Business Process** | \<AASM-BP.04\> |
-| **Use Cases Objective** | The user wants to add or delete the AAS content. |
+| **Use Cases Objective** | The user wants to add or delete AAS content. |
 | **System Boundary** |
 | **Precondition** | The user's user group is Admin, and the database system is operation. |
 | **Postcondition on success** | The web application may not be closed until these changes have also been changed in the database system. |
 | **Involved Roles** | User with role "Admin", GUI and database interface |
-| **Triggering Event** | User wants to add or delete the AAS content and accounts or divide the accounts into user groups. |
+| **Triggering Event** | User wants to add AAS content by uploading a .aasx file ("Add Asset") or delete AAS content.|
 
 ## 2.5 UC05 Administrate Accounts
 | **Nr. / ID** | \<AASM-UC.05\> |
 | --- | --- |
-| **Related Business Process** | \<AASM-BP.04\> |
 | **Use Cases Objective** | The user wants to add or delete accounts. The user also wants to divide the accounts into user groups (Basic, Advanced and Admin). |
 | **System Boundary** |
 | **Precondition** | The user's user group is Admin, and the database system is operation. |
 | **Postcondition on success** | The web application may not be closed until these changes have also been changed in the database system. |
 | **Involved Roles** | User with role "Admin", GUI and database interface |
-| **Triggering Event** | User wants to add or delete the AAS content and accounts or divide the accounts into user groups. |
+| **Triggering Event** | User wants to add or delete accounts or divide the accounts into user groups. |
 
 ## 2.6 UC06 Find asset
 | **Nr. / ID**   | \<AASM-UC.06\>  |
 | --- | --- |
-| **Related Business Process**   | \<AASM-BP.05\>  |
 | **Use Cases Objective**   | The user searches for an asset to find it in the GUI or receives a notification that the asset is not present.  |
 | **System Boundary** |
 | **Precondition** | Assets are successfully loaded |
@@ -148,7 +116,6 @@ _Login Successful_
 ## 2.7 UC07 Display asset
 | **Nr. / ID**   | \<AASM-UC.07\>  |
 | --- | --- |
-| **Related Business Process**   | (\<AASM-BP.06\>) |
 | **Use Cases Objective**   | The user finds the asset and clicks on it for display purposes and further details.  |
 | **System Boundary** |
 | **Precondition** | For a role-based access the current user role need to be validated.To view restricted data (based on user role) user may need to be logged in |
@@ -160,7 +127,7 @@ _Login Successful_
 
 ## 3.1 Frontend
 
-### 3.1.1 /AASM-REQ1/ GUI Components
+### 3.1.1 /AASM-REQ1/ Default landing page - GUI Components
 
 The GUI has a home page where the user can browse the package explorer with AAS content and log in to an account. When the user logs in, he gets access to a customized package explorer with an extension of more functions and dynamically customized content depending on the user's user group.
 
@@ -183,6 +150,8 @@ The user (more precisely the user with the role of Admin) has the possibility to
 
 The user should be able to effectively find desired AAS content using search functions. The user should be able to effectively find the desired content of the AAS using search functions.
 
+![](https://github.com/JoTec2002/TINF21C_AAS_Management/blob/271fd88e47147ff338d3c2488bad78aeca10941d/PROJECT/SRS/PicturesWiki/SearchREQ.png)
+
 ### 3.1.5 /AASM-REQ5/ Rest-API Support
 
 The software shall support the V3 Rest-API spezified in https://v3.admin-shell-io.com/swagger/index.html standard for communication between the client and database system.
@@ -191,12 +160,13 @@ The software shall support the V3 Rest-API spezified in https://v3.admin-shell-i
 
 The software should check whether an error has occurred. If an error occurs, the user should receive an easily readable and understandable error message.
 
-### 3.7 /AASM-REQ7/ MongoDB Integration
+## 3.2 Backend
+
+### 3.2.1 /AASM-REQ7/ MongoDB Integration
 The web application should enable persistent data storage with MongoDB as the database management system used.
 MongoDB is hosted on a Synology NAS using Ubuntu 22.4 and MongoDB Version 4
 
-
-# 4 Other product Characteristics
+# 4 Non-functional Requirements
 
 ### 4.1.1 /AASM-NF10/ Usability
 
@@ -208,11 +178,12 @@ Reliability is to be ensured by a responsive GUI with high error tolerance and a
 
 ### 4.1.3 /AASM-NF30/  Performance
 
-Fast interface
+The software should orientate on the recommended page load time by Google (2 seconds).
+Yet this time can vary, based on the internet connection and file size (e.g. images), therefore a loading time shorter than 7 seconds fulfils the requirements.
 
 ### 4.1.4 /AASM-NF40/ License
 
-License
+The software is published with a MIT License on GitHub.
 
 # 5 User privilege Matrix
 
@@ -229,25 +200,27 @@ License
 | PUT/POST/DELETE API-Calls ||| X |
 
 ## 5.1 Security Roles
+Security role informations are stored in the "myAASwithGlobalSecurityMetaModel". 
 
-Deny > Allow
+![](https://github.com/JoTec2002/TINF21C_AAS_Management/blob/e0dd294557b8eec0a0f2545c9a208505c2ebf3fe/PROJECT/SRS/PicturesWiki/AASSecurityModel.png)
+
+In this context, the hierarchy Deny > Allow is applied.
 
 ### 5.1.1 Role 0
 
-Deny Accses to Security Asset Submodels for all useres except the admin role 
+Deny Access to Security Asset Submodels for all users except the admin role.
 
 ### 5.1.2 Role 1
 
-Gives the Advanced user the ability to use the complete API
+Gives the Advanced user the ability to use the complete API with read calls.
 
 ### 5.1.3 Role 2
 
-Gives the Admin user the ability to use the complete API
+Gives the Admin user the ability to use the complete API with read, create, update and delete calls. Therefore it is possible to fulfil above requirements (e.g. Adding AAS-Models)
 
 ### 5.1.4 Role 3
 
-Gives the basic user the ability to accses the submodels with the semantic Id https://www.hsu-hh.de/aut/aas/identification or the semantic id https://www.hsu-hh.de/aut/aas/nameplate
-
+Gives the basic user the ability to access the submodels with the semantic id "/aas/identification" or the semantic id "/aas/nameplate"
 
 # Document information
 | Document author | Paul Brenner | 
