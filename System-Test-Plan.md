@@ -19,13 +19,13 @@ The testing scope for AAS Management is determined by the functions specified in
 # 3.	Features
 |Req-ID       |Functionality|Priority|T ID|
 |-------------|--------------------|--|--|
-|<AASM-UC.01> |Allow user to login |A|T001|
-|<AASM-UC.02> |Allow user to logout|A|T002|
-|<AASM-UC.03> |Allow user to edit their profile|B|T003|
-|<AASM-UC.04> |Allow user „Admin “ to add or delete the content|A|T004|
-|<AASM-UC.05> |Allow user “Admin “ to add or delete user and choose the role on admin Dashboard|A|T005|
-|<AASM-UC.06> |Allow user to get notification if Asset dosn’t exist |A|T006|
-|<AASM-UC.07> |Allow user to choose Asset and look at the deteils |A|T007|
+|UC01 |Allow user to login |A|T001|
+|UC02 |Allow user to logout|A|T002|
+|UC03 |Allow user to edit their profile|B|T003|
+|UC04 |Allow user „Admin “ to add or delete the content|A|T004|
+|UC05|Allow user “Admin “ to add or delete user and choose the role on admin Dashboard|A|T005|
+|UC06 |Allow user to get notification if Asset dosn’t exist |A|T006|
+|UC07 |Allow user to choose Asset and look at the deteils |A|T007|
 # 4.	Overall Strategy and Approach
 ## 4.1 Testing Strategy
 The testing strategy for the AAS Management application involves a comprehensive approach that includes manual and automated testing techniques. The testing will begin with unit testing, followed by integration testing, system testing, user acceptance testing, and regression testing. The testing team will work closely with the development team to ensure that any defects or errors are identified and fixed promptly. The testing will be conducted in a controlled environment that mimics the production environment, and the goal is to ensure that the application meets all the established requirements, is free from defects and errors, and is ready for release to end-users.
@@ -85,7 +85,7 @@ Defining Suspension Criteria and Resumption Requirements can improve the efficie
 •	The test data will be updated as needed to ensure that it remains relevant to the testing activities being performed.
 •	A tracking system will be used to keep track of all test data and ensure that it is being used correctly during testing.
 # 5.Executing Plan
-<AASM-UC.01> 
+UC01
 |Testcase ID|	T001|
 |------------|--------| 
 |TC Name |	User login|
@@ -101,7 +101,7 @@ Defining Suspension Criteria and Resumption Requirements can improve the efficie
 |4 |	Click on the "Login" button.| 	you see home page you’re your email address and logout Butten on top| 
  
  
-<AASM-UC.02> 
+UC02 
 |Testcase |ID |	T002 |
 |--------|----|------|
 |TC Name |	User logout| 
@@ -114,7 +114,7 @@ Defining Suspension Criteria and Resumption Requirements can improve the efficie
 |----|--------|-------------------------|
 |1| 	Click on log out button|  	Home paged reloaded automatically and you see log in Butten on top| 
  
-<AASM-UC.03> 
+UC03 
 |Testcase ID |	T003| 
 |---------|-----|
 |TC Name|	Change Email and Password |
@@ -130,7 +130,7 @@ Defining Suspension Criteria and Resumption Requirements can improve the efficie
 |3 |	Click on edit  |	You can edit your information |
 |4 |	Click on save| 	Your information is saved and text fields are inactive and you see edit button again. |
  
-<AASM-UC.04> 
+UC04 
 |Testcase ID| 	T004| 
 |-----------|--------|
 |TC Name |	Administrate AAS content|
@@ -146,7 +146,7 @@ Defining Suspension Criteria and Resumption Requirements can improve the efficie
 |3|	Click delete button|	You can delete asset|
 |4|	Click save to save changes|	The asset will be uptodate|
 
-<AASM-UC.05> 
+UC05 
 |Testcase ID |	T005|
 |------------|--------|
 |TC Name |	Administrate Accounts|
@@ -162,7 +162,7 @@ Defining Suspension Criteria and Resumption Requirements can improve the efficie
 |3|	Click delete icon|	You see Pop-Up for confirmation |
 |4|	Click delete|	The user will be deleted|
 |5|	Click close|	Confirmation windows will be closed|
-<AASM-UC.06> 
+UC06 
 |Testcase ID |	T006|
 |------------|-------|
 |TC Name |	Find asset|
@@ -176,7 +176,7 @@ Defining Suspension Criteria and Resumption Requirements can improve the efficie
 |1 	|Enter asset name in  search-field |	You see asset while typing| 
 |2	|Completed enter asset name|	You see nothing as result|
  
-<AASM-UC.07> 
+UC07 
 |Testcase ID| 	T007|
 |-----------|--------|
 |TC Name |	Display asset|
