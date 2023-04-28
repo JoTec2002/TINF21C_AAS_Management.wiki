@@ -213,7 +213,7 @@ Usability is to be ensured by a simple layout and by a human-centered interface.
 
 Reliability is to be ensured by a responsive GUI with high error tolerance and a database with accurate and consistent data.
 
-### 4.1.3 /AASM-NF30/  Performance
+### 4.1.3 /AASM-NF30/ Performance
 
 The software should orientate on the recommended page load time by Google (2 seconds).
 Yet this time can vary, based on the internet connection and file size (e.g. images), therefore a loading time shorter than 7 seconds fulfils the requirements.

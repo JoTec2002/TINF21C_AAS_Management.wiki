@@ -12,7 +12,8 @@
 | --- | --- | --- | --- |
 | 0.1 | 30.10.2022 | Jonas Graubner | Created |
 | 0.2 | 09.11.2022 | Jonas Graubner | Added Subsystem Specification |
-| 0.3 | 03.04.2023 | Jonas Graubner | Changed AASX Server implementation|
+| 0.3 | 03.04.2023 | Jonas Graubner | Changed AASX Server implementation |
+| 0.4 | 28.04.2023 | Jonas Graubner | Changed Module implementation |
 
 # Table of content
 - [1 Introduction](#1-introduction)
@@ -63,7 +64,7 @@ The Web frontend Calls the API and provides the user with an Interface for the A
 
 | Subsystem specification ID | MOD01 |
 |---|---|
-| System requirements covered | <ul><li>AASM-F20 AAS content data management </li><li> AASM-D10 MongoDB </li><li> AASM-NF20 Reliability </li></ul> |
+| System requirements covered | <ul><li>AASM-REQ7</li><li>AASM-NF20 Reliability</li></ul> |
 | Service | The MongoDB Server provides a reliable place to store all AAS Assets. |
 | Interfaces | MongoDB C# Driver |
 | External data | none |
@@ -71,29 +72,42 @@ The Web frontend Calls the API and provides the user with an Interface for the A
 | Module documentation | --- |
 <br/>
 
-## 5.2 MOD02 Backend API
+## 5.2 MOD02 AASX Server
 
 | Subsystem specification ID | MOD02 |
 | --- | --- |
-| System requirements covered | <ul><li>AASM-F10 Identity & Access Management</li><li>AASM-F40 Rest-API Support</li><li>AASM-F50 Error Display</li></ul> |
+| System requirements covered | <ul><li>AASM-REQ2 Identity & Access Management</li><li>AASM-REQ3 AAS content data management</li><li>AASM-REQ5 Rest-API Support</li><li>AASM-REQ6 Error Display</li><li>AASM-REQ7 MongoDB Integration</li><li>AASM-NF20/ Reliability</li><li>AASM-NF30 Performance</li></ul> |
 | Service | The connection between the Backend and the Frontend is realised via the REST-API. All Data that is shown in the Frontend is provided via the REST-API. The API is sending the Data according to the user role. |
-| Interfaces | software |
+| Interfaces | software, REST-API |
 | External data | none |
 | Storage location | _This shall be added in the fourth semester_ |
 | Module documentation | --- |
 <br />
 
-## 5.3 MOD03 Web Application
+## 5.3 MOD03 Web Asset View
 
 | Subsystem specification ID | MOD03 |
 | --- | --- |
-| System requirements covered | <ul><li>AASM-FX0 GUI Components</li><li>AASM-F30 Search functionalities</li><li>AASM-F50 Error Display</li><li>AASM-NF10 Usability</li></ul> |
-| Service | The Web Application represents the User Interface to the AAS Management. The user can login an perform actions according to his user role. Any unsolvable error is presented to the user. |
+| System requirements covered | <ul><li>AASM-REQ1 GUI Components</li><li>AASM-REQ3 AAS content data management</li><li>AASM-REQ4 Search functionalities</li><li>AASM-REQ5 Rest-API Support</li><li>AASM-REQ6 Error Display</li><li>AASM-NF10 Usability</li><li>AASM-NF30 Performance</li></ul> |
+| Service | The Web Asset View allows the user to View the Assets provided via the Server API. The user can login an perform actions according to his user role. Any unsolvable error is presented to the user. |
+| Interfaces | Software, REST-API, Web View |
+| External data | none |
+| Storage location | _This shall be added in the fourth semester_ |
+| Module documentation | --- |
+<br />
+
+## 5.4 MOD04 Web User Administration
+
+| Subsystem specification ID | MOD04 |
+| --- | --- |
+| System requirements covered | <ul><li>AASM-REQ2 Identity & Access Management</li><li>AASM-REQ6 Error Display</li><li>AASM-NF10 Usability</li></ul> |
+| Service | Via the Web Administration the user can add, edit and delete users. The user can login an perform actions according to his user role. Any unsolvable error is presented to the user. |
 | Interfaces | Software, REST-API |
 | External data | none |
 | Storage location | _This shall be added in the fourth semester_ |
 | Module documentation | --- |
 <br />
+
 
 # 6 Technical Concepts
 
