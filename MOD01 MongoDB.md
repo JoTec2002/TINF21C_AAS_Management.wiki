@@ -10,13 +10,16 @@
 
 | **Version** | **Date** | **Author** | **Comment** |
 | --- | --- | --- | --- |
-| 0.1 | 28.04.2023 | Jonas Graubner | Created 1-5 |
+| 0.1 | 28.04.2023 | Jonas Graubner | Created 1-6 |
 
 
 # Table of content
 - [1. Scope](#1-scope)
 - [2. Glossary](#2-glossary)
 - [3. Module Requirements](#3-module-requirements)
+  * [3.1. User View](#31-user-view)
+  * [3.2. Requirements](#32-requirements)
+  * [3.3. Module Context](#33-module-context)
 - [4. Analysis](#4-analysis)
 - [5. Design](#5-design)
 - [6. Implementation](#6-implementation)
@@ -71,6 +74,9 @@ For each collection exists an own read, update and save delete function.
 The functions to initialize the Database, delete in Database, write to Database and import AAS Environment into Database can be used for all different collections.
 
 # 6. Implementation
+
+The MongoDB .NET/c# Driver is used to creacte an Connection in C# to the MongoDB.
+The Driver also handles the conversion from C# Object to BSON/JSON documents and vice versa.
 
 # 7. Module Tests
 
