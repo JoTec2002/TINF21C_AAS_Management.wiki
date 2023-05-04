@@ -24,7 +24,7 @@
 
 - Apache Webserver with javascript enabled 
 
-- Wondows 10/11 server or current/latest Ubuntu/Debian Linux Server with ASP.NET Core Runtime 6.0.x
+- Windows 10/11 server or current/latest Ubuntu/Debian Linux Server with ASP.NET Core Runtime 6.0.x
     
 ### Frontend User Requirements:
 - a state-of-the-art browser, e.g. Firefox or Edge
@@ -33,13 +33,15 @@
 ## 2.2 Installation Process
 
 ### Installation of the AASX-Server
-The binaries are available in the Executable Folder under AasxServerBlazor. We provide portable dotnet assemblies. Or you can build them yourself with the dotnet 6.0.x SDK and the provided Build Script [SOURCE/Server/aasx-server/src/BuildForRelease.ps1](https://github.com/JoTec2002/TINF21C_AAS_Management/blob/main/SOURCE/Server/aasx-server/src/BuildForRelease.ps1). The AASX Server relies on .Net Core 6.0.x.
+The binaries are available in the Executable Folder in the [AasxServerBlazor.zip](https://github.com/JoTec2002/TINF21C_AAS_Management/blob/main/EXECUTABLES/AasxServerBlazor.zip). These are portable dotnet assemblies.
+ Or you can build them yourself with the dotnet 6.0.x SDK and the provided Build Script [SOURCE/Server/aasx-server/src/BuildForRelease.ps1](https://github.com/JoTec2002/TINF21C_AAS_Management/blob/main/SOURCE/Server/aasx-server/src/BuildForRelease.ps1). 
+ The AASX Server relies on .Net Core 6.0.x.
 
 
 #### Running for Demonstration
 
-We include an example AASX and various extra files (*e.g.*, certificates) in
-the Executable Folder so that you can readily start the server for demonstration
+We include example AASX and various extra files (*e.g.*, certificates) in
+the AasxServerBlazor.zip so that you can readily start the server for demonstration
 purposes. The scripts `startForDemo.sh` and `startForDemo.bat` will start the
 server with these pre-packaged files.
 
@@ -58,7 +60,7 @@ server variant. For example:
 AasxServerWindows.exe --rest --data-path /path/to/aasxs --mongo mongodb://127.0.0.1:27017/
 ```
 
-You can see the AAS on the server with: http://localhost:5001/.
+You can see testwise the AAS on the server with: http://localhost:5001/. The Server may take a few Minutes to startup.
 
 #### Running on Linux
 
