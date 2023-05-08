@@ -11,6 +11,7 @@
 | **Version** | **Date** | **Author** | **Comment** |
 | --- | --- | --- | --- |
 | 0.1 | 02.05.2023 | Jonas Graubner | Created 1-3 |
+| 0.1 | 08.05.2023 | Jonas Graubner | Created 4-6 |
 
 
 # Table of content
@@ -57,17 +58,28 @@ This Module provides the REST-API for the frontend hereby it fulfills the follow
 
 ## 3.3. Module Context
 
-This implemantation of an AASX Server is based on the [AASX Server of the IDTA](https://github.com/admin-shell-io/aasx-server).
-This Server was modified in multiple ways.
-First was added an extra Class which houses the MongoDB Interface (s. MOD01).
-In the second step all internal API Methods were rewritten to read from MongoDB instead of the internal Array.
-Lastly the security Check Method was enhanced so that it can accomidate a more widly type of request from the V3 standard.
+This implemantation of an AASX Server is based on the [AASX Server of the IDTA](https://github.com/admin-shell-io/aasx-server). It provides the Rest-API for the frontend (MOD3 & MOD4.)
+
 
 # 4. Analysis
 
+The primary Job of this Module is to convert all different AASX standardised formats in it's internal storage objects and back, which are stored in the MongoDB with the help of MOD01 and the local .aasx files.
+
 # 5. Design
 
+All Interfaces for this Module were already existing.
+The Module implements the following Interfaces:
+
+- DotAAS Part 2 | HTTP/REST | Asset Administration Shell Repository (ASP.NET Core 3.1) - used for the json communication on the API
+- .aasx file format to store the assets in file for easy exchange.
+- Mongo DB Interface from MOD01
+
 # 6. Implementation
+
+To accomidate all requirements the Server was modified in multiple ways.
+First was added an extra Class which houses the MongoDB Interface (s. MOD01).
+In the second step all internal API Methods were rewritten to read from MongoDB instead of the internal Array.
+Lastly the security Check Method was enhanced so that it can accomidate a more widly type of request from the V3 standard.
 
 # 7. Module Tests
 
