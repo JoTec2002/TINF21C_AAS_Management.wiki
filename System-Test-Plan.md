@@ -2,8 +2,8 @@
 
 | **Version** | **Date** | **Author** | **Comment** |
 | --- | --- | --- | --- |
-| 0.1 | 24.04.2023 | Mohaddeseh Tibashi, Selvana Ayunda | Created |
-| 0.2 | 25.04.2023 | Selvana Ayunda | Added Testplann |
+| 0.1 | 24.04.2023 | Mohaddeseh Tibashi, Selvana Ayunda | Created and add executing plann |
+| 0.2 | 25.04.2023 | Selvana Ayunda | Added Testschedule |
 
 # 1.	Introduction
 ## 1.1	Purpose
