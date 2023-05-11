@@ -62,7 +62,7 @@ This section reflects on different business processes and use cases which shall 
 
 ## 3.1 Use Cases
 
-![title](/Users/lukapa/Documents/Informatik/DHBW Informatik/4. Semester/Softwareengineering/Projekt AAS-Management/Blank diagram)
+[Untitled-2.pdf](https://github.com/JoTec2002/TINF21C_AAS_Management/files/11452381/Untitled-2.pdf)
 
 _Figure 1: Use Case Overview Diagram_
 
@@ -71,11 +71,11 @@ _Figure 1: Use Case Overview Diagram_
 | **Title**               | Log-In                          |
 | **Use Cases Objective** | User wants to log into account. |
 
-![title](/Users/lukapa/Documents/Informatik/DHBW Informatik/4. Semester/Softwareengineering/Projekt AAS-Management/Blank diagram-2)
+[Blank diagram.pdf](https://github.com/JoTec2002/TINF21C_AAS_Management/files/11452364/Blank.diagram.pdf)
 
 _Figure 2a: \<AASM-UC.01\> User logs in_
 
-![title](/Users/lukapa/Documents/Informatik/DHBW Informatik/4. Semester/Softwareengineering/Projekt AAS-Management/Blank diagram-3)
+[Blank diagram-2.pdf](https://github.com/JoTec2002/TINF21C_AAS_Management/files/11452388/Blank.diagram-2.pdf)
 
 _Figure 2b: \<AASM-UC.01\> User assignment to corresponding role_
 
@@ -84,7 +84,7 @@ _Figure 2b: \<AASM-UC.01\> User assignment to corresponding role_
 | **Title**               | Log-Out                               |
 | **Use Cases Objective** | User wants to log out of his account. |
 
-![title](/Users/lukapa/Documents/Informatik/DHBW Informatik/4. Semester/Softwareengineering/Projekt AAS-Management/)
+[Blank diagram-3.pdf](https://github.com/JoTec2002/TINF21C_AAS_Management/files/11452398/Blank.diagram-3.pdf)
 
 _Figure 3: \<AASM-UC.02\> User logs out_
 
@@ -93,7 +93,7 @@ _Figure 3: \<AASM-UC.02\> User logs out_
 | **Title**               | Managing own Account                                                                                              |
 | **Use Cases Objective** | The user wants to use the self-services for e-mail and password change to modify these components of the account. |
 
-![title](/Users/lukapa/Documents/Informatik/DHBW Informatik/4. Semester/Softwareengineering/Projekt AAS-Management/)
+[Blank diagram-4.pdf](https://github.com/JoTec2002/TINF21C_AAS_Management/files/11452417/Blank.diagram-4.pdf)
 
 _Figure 4: \<AASM-UC.03\> User changes password or email address_
 
@@ -102,7 +102,7 @@ _Figure 4: \<AASM-UC.03\> User changes password or email address_
 | **Title**               | Administrate AAS content                         |
 | **Use Cases Objective** | The user wants to add or delete the AAS content. |
 
-![title](/Users/lukapa/Documents/Informatik/DHBW Informatik/4. Semester/Softwareengineering/Projekt AAS-Management/)
+[Blank diagram-5.pdf](https://github.com/JoTec2002/TINF21C_AAS_Management/files/11452426/Blank.diagram-5.pdf)
 
 _Figure 5: \<AASM-UC.04\> User administrates AAS content_
 
@@ -111,7 +111,7 @@ _Figure 5: \<AASM-UC.04\> User administrates AAS content_
 | **Title**               | Administrate accounts                                                                                                              |
 | **Use Cases Objective** | The user wants to add or delete accounts. The user also wants to divide the accounts into user groups (Basic, Advanced and Admin). |
 
-![title](/Users/lukapa/Documents/Informatik/DHBW Informatik/4. Semester/Softwareengineering/Projekt AAS-Management/)
+[Blank diagram-6.pdf](https://github.com/JoTec2002/TINF21C_AAS_Management/files/11452430/Blank.diagram-6.pdf)
 
 _Figure 6: \<AASM-UC.05\> User administrates accounts_
 
@@ -120,7 +120,7 @@ _Figure 6: \<AASM-UC.05\> User administrates accounts_
 | **Title**               | Find asset                                                                                                     |
 | **Use Cases Objective** | The user searches for an asset to find it in the GUI or receives a notification that the asset is not present. |
 
-![title](/Users/lukapa/Documents/Informatik/DHBW Informatik/4. Semester/Softwareengineering/Projekt AAS-Management/)
+[Blank diagram-7.pdf](https://github.com/JoTec2002/TINF21C_AAS_Management/files/11452435/Blank.diagram-7.pdf)
 
 _Figure 7: \<AASM-UC.06\> User searches asset_
 
@@ -129,8 +129,9 @@ _Figure 7: \<AASM-UC.06\> User searches asset_
 | **Title**               | Display asset                                                                       |
 | **Use Cases Objective** | The user finds the asset and clicks on it for display purposes and further details. |
 
-![title](/Users/lukapa/Documents/Informatik/DHBW Informatik/4. Semester/Softwareengineering/Projekt AAS-Management/)
-_Figure 7: \<AASM-UC.06\> User wants to display asset_
+[Blank diagram-8.pdf](https://github.com/JoTec2002/TINF21C_AAS_Management/files/11452439/Blank.diagram-8.pdf)
+
+_Figure 8: \<AASM-UC.07\> User wants to display asset_
 
 # 4 Features
 
