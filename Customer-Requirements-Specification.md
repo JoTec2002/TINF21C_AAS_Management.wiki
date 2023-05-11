@@ -201,4 +201,4 @@ The user group shall not depend on gender, marital status or age. The only depen
 | Document author                    | Luka Dominik Pavic |
 | ---------------------------------- | ------------------ |
 | Created on                         | 11.10.2022         |
-| Duale Hochschule Baden-Württemberg |
+| Duale Hochschule Baden-Württemberg 
