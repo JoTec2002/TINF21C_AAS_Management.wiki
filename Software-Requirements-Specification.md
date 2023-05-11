@@ -88,15 +88,14 @@ MongoDB is hosted on a Synology NAS using Ubuntu 22.4 and MongoDB Version 4
 | **Involved Roles** | Any user, GUI and database interface |
 | **Triggering Event** | User opens the GUI and wants to log into user's account. |
 
+![Login](https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96117377/e6f931f8-a53d-4ae3-bc7c-5e8a9575e42c)
+
 ![](https://github.com/JoTec2002/TINF21C_AAS_Management/blob/6ca0c53288f6e67021cd481ccee6a2cc53f83ba5/PROJECT/SRS/PicturesWiki/Login_v0.1.png)
 _Login Button_
 
 <img src="https://github.com/JoTec2002/TINF21C_AAS_Management/blob/a3cf835b1ba901430d16089037071c83d49dc254/PROJECT/SRS/PicturesWiki/LoginCredentials_v0.1.png"  width="50%" height="50%">
 
 _Input Dialoge for User Credentials_
-
-![](https://github.com/JoTec2002/TINF21C_AAS_Management/blob/275df4852b4419166a7e875f4157720efbe53e15/PROJECT/SRS/PicturesWiki/LoginSuccessful_v0.1.png)
-_Login Successful_
 
 ## 2.2 UC02 Logout
 | **Nr. / ID** | \<AASM-UC.02\> |
@@ -108,6 +107,8 @@ _Login Successful_
 | **Involved Roles** | Any user and GUI |
 | **Triggering Event** | User wants to log out of account. |
 
+![Logout](https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96117377/ae81adb8-69ac-46fa-98ca-cb2951c3bb57)
+
 ## 2.3 UC03 Managing own Account
 | **Nr. / ID** | \<AASM-UC.03\> |
 | --- | --- |
@@ -117,6 +118,10 @@ _Login Successful_
 | **Postcondition on success** | The web application may not be closed until these changes have also been changed in the database system. |
 | **Involved Roles** | Any user, GUI and database interface |
 | **Triggering Event** | User wants to change password and/or e-mail address. |
+
+![ManagingOwnAccount](https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96117377/cefa7a10-d435-42dd-9511-c6bacc0bcbfc)
+
+![UserAssignment](https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96117377/4f936e34-fbb7-4305-bfe6-430e56a60373)
 
 ## 2.4 UC04 Administrate AAS content
 | **Nr. / ID** | \<AASM-UC.04\> |
@@ -128,6 +133,8 @@ _Login Successful_
 | **Involved Roles** | User with role "Admin", GUI and database interface |
 | **Triggering Event** | User wants to add AAS content by uploading a .aasx file ("Add Asset") or delete AAS content.|
 
+![AdministrateAASContent](https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96117377/422bfcbd-3018-4f67-bd24-ef4249621179)
+
 ## 2.5 UC05 Administrate Accounts
 | **Nr. / ID** | \<AASM-UC.05\> |
 | --- | --- |
@@ -138,6 +145,8 @@ _Login Successful_
 | **Involved Roles** | User with role "Admin", GUI and database interface |
 | **Triggering Event** | User wants to add or delete accounts or divide the accounts into user groups. |
 
+![AdministrateAccounts](https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96117377/7a28e4c7-412b-498b-8a64-ae5209f3a993)
+
 ## 2.6 UC06 Find asset
 | **Nr. / ID**   | \<AASM-UC.06\>  |
 | --- | --- |
@@ -147,6 +156,8 @@ _Login Successful_
 | **Postcondition on success** |
 | **Involved Roles** | Any user, GUI and database interface |
 | **Triggering Event** | User enters search term into the search field |
+<img src="https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96117377/5bbd90d4-f972-4f66-8891-4b53e6ad3615"  width="600">
+
 
 ## 2.7 UC07 Display asset
 | **Nr. / ID**   | \<AASM-UC.07\>  |
@@ -158,7 +169,9 @@ _Login Successful_
 | **Involved Roles** | Any user, GUI and database interface |
 | **Triggering Event** | User selects an Asset (by click) |
 
-![](https://github.com/JoTec2002/TINF21C_AAS_Management/blob/d46b6052c5e570c3d910aa3f13199b2addca9c54/PROJECT/SRS/PicturesWiki/DisplayAsset.png)
+<img src="https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96117377/95e076e5-a181-4568-9fe6-c40ee47d66f8">
+
+<img src="https://github.com/JoTec2002/TINF21C_AAS_Management/blob/d46b6052c5e570c3d910aa3f13199b2addca9c54/PROJECT/SRS/PicturesWiki/DisplayAsset.png"  width="600">
 
 # 3 Functional Requirements
 
@@ -169,11 +182,11 @@ _Login Successful_
 The GUI has a home page where the user can browse the package explorer with AAS content and log in to an account. When the user logs in, he gets access to a customized package explorer with an extension of more functions and dynamically customized content depending on the user's user group.
 
 ### 3.1.2 /AASM-REQ2/ Identity & Access Management
-![](https://github.com/JoTec2002/TINF21C_AAS_Management/blob/f2ceb1dee6289082a60577cd83104bc629080fcf/PROJECT/SRS/PicturesWiki/UserManagement.png)
+<img src="https://github.com/JoTec2002/TINF21C_AAS_Management/blob/f2ceb1dee6289082a60577cd83104bc629080fcf/PROJECT/SRS/PicturesWiki/UserManagement.png"  width="400">
 
 _User Management - Settings Admin v0.2_
 
-![](https://github.com/JoTec2002/TINF21C_AAS_Management/blob/f2ceb1dee6289082a60577cd83104bc629080fcf/PROJECT/SRS/PicturesWiki/AddUser.png)
+<img src="https://github.com/JoTec2002/TINF21C_AAS_Management/blob/f2ceb1dee6289082a60577cd83104bc629080fcf/PROJECT/SRS/PicturesWiki/AddUser.png"  width="400">
 
 _User Management - Add user v0.2_
 
@@ -186,8 +199,8 @@ The user (more precisely the user with the role of Admin) has the possibility to
 ### 3.1.4 /AASM-REQ4/ Search functionalities
 
 The user should be able to effectively find desired AAS content using search functions. The user should be able to effectively find the desired content of the AAS using search functions.
+<img src="https://github.com/JoTec2002/TINF21C_AAS_Management/blob/271fd88e47147ff338d3c2488bad78aeca10941d/PROJECT/SRS/PicturesWiki/SearchREQ.png"  width="400">
 
-![](https://github.com/JoTec2002/TINF21C_AAS_Management/blob/271fd88e47147ff338d3c2488bad78aeca10941d/PROJECT/SRS/PicturesWiki/SearchREQ.png)
 
 ### 3.1.5 /AASM-REQ5/ Rest-API Support
 
@@ -238,8 +251,7 @@ The software is published with a MIT License on GitHub.
 
 ## 5.1 Security Roles
 Security role informations are stored in the "myAASwithGlobalSecurityMetaModel". 
-
-![](https://github.com/JoTec2002/TINF21C_AAS_Management/blob/e0dd294557b8eec0a0f2545c9a208505c2ebf3fe/PROJECT/SRS/PicturesWiki/AASSecurityModel.png)
+<img src="https://github.com/JoTec2002/TINF21C_AAS_Management/blob/e0dd294557b8eec0a0f2545c9a208505c2ebf3fe/PROJECT/SRS/PicturesWiki/AASSecurityModel.png"  width="400">
 
 
 ### 5.1.1 Role 0
