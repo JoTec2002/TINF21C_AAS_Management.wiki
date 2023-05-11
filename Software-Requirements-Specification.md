@@ -1,4 +1,4 @@
-**Version 0.11**
+**Version 0.12**
 
 # Version History
 
@@ -15,6 +15,8 @@
 | 0.9 | 04.04.2023 | Paul Brenner | Creation of Markdown-Wiki |
 | 0.10 | 17.04.2023 | Paul Brenner | Remove Business Processes, general improvements |
 | 0.11 | 17.04.2023 | Paul Brenner | Fixed Requirements, create Use Case Add/Edit Asset |
+| 0.12 | 11.05.2023 | Paul Brenner | Add Use-Cases |
+
 # Table of contents
 - [1 Concept and general conditions](#1-concept-and-general-conditions)
   * [1.1 Goal](#11-goal)
