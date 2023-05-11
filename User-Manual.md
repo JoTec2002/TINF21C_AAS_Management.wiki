@@ -157,7 +157,7 @@ In the Executable Folder under frontend you find the frontend pre build as stati
 
 ## 3.2 Login Dialog
 ![image](https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96350423/db48535f-f205-4b8a-913d-2fd28170dc0d)
-enter your access data to acess more infos 
+enter your access data to access more infos 
 ## 3.3 More Infos in Asset Deteils:
 ![image](https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96350423/58e168ff-dfce-4366-9243-8a54d4c5289f)
 infos are clickable
