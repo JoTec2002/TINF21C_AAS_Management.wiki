@@ -23,7 +23,6 @@
   * [1.2 Product Environment](#12-product-environment)
   * [1.3 System Environment](#13-system-environment)
     + [1.3.1 General](#131-general)
-    + [1.3.2 Product Data - /AASM-D10/ MongoDB](#132-product-data----aasm-d10--mongodb)
 - [2 Use Cases](#2-use-cases)
   * [2.1 UC01 Login](#21-uc01-login)
   * [2.2 UC02 Logout](#22-uc02-logout)
@@ -71,11 +70,6 @@ The AAS is a concept of the Industrie 4.0 platform for the standardized implemen
 ### 1.3.1 General
 
 AAS Management is a web application and therefore only requires an Internet connection and an installed web browser on the computer work.
-
-### 1.3.2 Product Data - /AASM-D10/ MongoDB
-The web application should enable persistent data storage with MongoDB as the database management system used.
-
-MongoDB is hosted on a Synology NAS using Ubuntu 22.4 and MongoDB Version 4
 
 # 2 Use Cases
 
