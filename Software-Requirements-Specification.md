@@ -199,8 +199,8 @@ The user (more precisely the user with the role of Admin) has the possibility to
 ### 3.1.4 /AASM-REQ4/ Search functionalities
 
 The user should be able to effectively find desired AAS content using search functions. The user should be able to effectively find the desired content of the AAS using search functions.
-<img src="https://github.com/JoTec2002/TINF21C_AAS_Management/blob/271fd88e47147ff338d3c2488bad78aeca10941d/PROJECT/SRS/PicturesWiki/SearchREQ.png"  width="400">
 
+<img src="https://github.com/JoTec2002/TINF21C_AAS_Management/blob/271fd88e47147ff338d3c2488bad78aeca10941d/PROJECT/SRS/PicturesWiki/SearchREQ.png"  width="400">
 
 ### 3.1.5 /AASM-REQ5/ Rest-API Support
 
