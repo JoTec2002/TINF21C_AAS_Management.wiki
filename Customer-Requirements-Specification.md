@@ -71,11 +71,11 @@ _Figure 1: Use Case Overview Diagram_
 | **Title**               | Log-In                          |
 | **Use Cases Objective** | User wants to log into account. |
 
-[Blank diagram.pdf](https://github.com/JoTec2002/TINF21C_AAS_Management/files/11452364/Blank.diagram.pdf)
+<img width="508" alt="Blank diagram" src="https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96302829/7a592fa1-42bb-42d8-8e7e-450c4db1ed29">
 
 _Figure 2a: \<AASM-UC.01\> User logs in_
 
-[Blank diagram-2.pdf](https://github.com/JoTec2002/TINF21C_AAS_Management/files/11452388/Blank.diagram-2.pdf)
+![Blank diagram-3](https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96302829/c23b65aa-56ee-4138-aaf0-5cb7d8ace760)
 
 _Figure 2b: \<AASM-UC.01\> User assignment to corresponding role_
 
@@ -84,7 +84,7 @@ _Figure 2b: \<AASM-UC.01\> User assignment to corresponding role_
 | **Title**               | Log-Out                               |
 | **Use Cases Objective** | User wants to log out of his account. |
 
-[Blank diagram-3.pdf](https://github.com/JoTec2002/TINF21C_AAS_Management/files/11452398/Blank.diagram-3.pdf)
+![Blank diagram-4](https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96302829/7b9d561e-cb96-4638-ac92-72d2eae8bbc3)
 
 _Figure 3: \<AASM-UC.02\> User logs out_
 
