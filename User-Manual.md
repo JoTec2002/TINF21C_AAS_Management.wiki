@@ -5,6 +5,7 @@
 | ------- | ---- | ------ | ------- |
 | 0.1 | 17.04.2023 | Paul Brenner | Created User Manual |
 | 0.2 | 28.04.2023 | Jonas Graubner | Add installation description |
+| 0.3 | 11.05.2023 | Selvana Ayunda | GUI description |
 
 ***
 # 1 Introduction
@@ -137,4 +138,43 @@ In the Executable Folder under frontend you find the frontend pre build as stati
 
 # 3 Graphical User Interface
 ## 3.1 Home Page
-![](https://github.com/JoTec2002/TINF21C_AAS_Management/blob/2a679d8f99dcbb418c93875cc0448ce0b2e1a526/PROJECT/SRS/PicturesWiki/Home.png)
+
+
+1. If you click on Asset:
+![image](https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96350423/a3e2930d-f39b-465e-a0ec-e1793b49e751)
+* 1: Show the current server, you can change url-server
+* 2: Login 
+* 3: Message to remember you if you want more infos in Asset deteils, you have to login.
+* 4: Asset deteils contents infos Asset and they are clickable
+* 5: Asset
+* 6: Search function to search certain asset
+* 7: always lead you to home page
+
+2. Login Dialog
+![image](https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96350423/db48535f-f205-4b8a-913d-2fd28170dc0d)
+enter your access data to acess more infos 
+3. More Infos in Asset Deteils:
+![image](https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96350423/58e168ff-dfce-4366-9243-8a54d4c5289f)
+infos are clickable
+4. Admindashboard:
+![image](https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96350423/c014e725-b308-4798-a90e-6fa06a550834)
+go to admindashboard
+![image](https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96350423/8be9c09e-0806-433e-8baf-39492e79350c)
+* 1. Search function
+* 2. Members
+* 3. Membersrole
+* 4. action to manage your member
+* 5. button to create new member
+5. Add Asset Page
+![image](https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96350423/cef76b57-3ee4-4ece-904b-da513765df78)
+* 1. Upload your aas file
+* 2. Give valid id
+* 3. to submit your asset on server 
+6. Delete Asset
+![image](https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96350423/e491020a-4f4b-49e2-9926-0a081ad91378)
+![image](https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96350423/bdbfff8f-b9ce-4288-b178-516992ea0937)
+as admin you can delete asset
+
+
+
+
