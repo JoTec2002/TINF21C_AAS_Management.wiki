@@ -92,10 +92,10 @@ MongoDB is hosted on a Synology NAS using Ubuntu 22.4 and MongoDB Version 4
 
 ![Login](https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96117377/e6f931f8-a53d-4ae3-bc7c-5e8a9575e42c)
 
-![](https://github.com/JoTec2002/TINF21C_AAS_Management/blob/6ca0c53288f6e67021cd481ccee6a2cc53f83ba5/PROJECT/SRS/PicturesWiki/Login_v0.1.png)
+![Login_v0 1](https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96117377/2a3a44ad-ebe7-4f4c-9d5d-ab0a7e30d67a)
 _Login Button_
 
-<img src="https://github.com/JoTec2002/TINF21C_AAS_Management/blob/a3cf835b1ba901430d16089037071c83d49dc254/PROJECT/SRS/PicturesWiki/LoginCredentials_v0.1.png"  width="50%" height="50%">
+<img src="https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96117377/a5b8d2bf-001c-424e-afdb-9f73400ed75c"  width="50%" height="50%">
 
 _Input Dialoge for User Credentials_
 
@@ -173,7 +173,7 @@ _Input Dialoge for User Credentials_
 
 <img src="https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96117377/95e076e5-a181-4568-9fe6-c40ee47d66f8">
 
-<img src="https://github.com/JoTec2002/TINF21C_AAS_Management/blob/d46b6052c5e570c3d910aa3f13199b2addca9c54/PROJECT/SRS/PicturesWiki/DisplayAsset.png"  width="600">
+<img src="https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96117377/061f49b0-c6c0-4afd-9e1a-0ab93f620046"  width="600">
 
 # 3 Functional Requirements
 
@@ -184,11 +184,11 @@ _Input Dialoge for User Credentials_
 The GUI has a home page where the user can browse the package explorer with AAS content and log in to an account. When the user logs in, he gets access to a customized package explorer with an extension of more functions and dynamically customized content depending on the user's user group.
 
 ### 3.1.2 /AASM-REQ2/ Identity & Access Management
-<img src="https://github.com/JoTec2002/TINF21C_AAS_Management/blob/f2ceb1dee6289082a60577cd83104bc629080fcf/PROJECT/SRS/PicturesWiki/UserManagement.png"  width="400">
+<img src="https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96117377/714e04d4-eaf8-4dd1-9834-9e80095c6787" width="400">
 
 _User Management - Settings Admin v0.2_
 
-<img src="https://github.com/JoTec2002/TINF21C_AAS_Management/blob/f2ceb1dee6289082a60577cd83104bc629080fcf/PROJECT/SRS/PicturesWiki/AddUser.png"  width="400">
+<img src="https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96117377/e090192d-e4b2-4545-8263-e21b0a498119"  width="400">
 
 _User Management - Add user v0.2_
 
@@ -202,7 +202,7 @@ The user (more precisely the user with the role of Admin) has the possibility to
 
 The user should be able to effectively find desired AAS content using search functions. The user should be able to effectively find the desired content of the AAS using search functions.
 
-<img src="https://github.com/JoTec2002/TINF21C_AAS_Management/blob/271fd88e47147ff338d3c2488bad78aeca10941d/PROJECT/SRS/PicturesWiki/SearchREQ.png"  width="400">
+<img src="https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96117377/75a4a0be-e685-44ca-943c-e1ef16ce62b3"  width="400">
 
 ### 3.1.5 /AASM-REQ5/ Rest-API Support
 
@@ -252,8 +252,9 @@ The software is published with a MIT License on GitHub.
 | PUT/POST/DELETE API-Calls ||| X |
 
 ## 5.1 Security Roles
-Security role informations are stored in the "myAASwithGlobalSecurityMetaModel". 
-<img src="https://github.com/JoTec2002/TINF21C_AAS_Management/blob/e0dd294557b8eec0a0f2545c9a208505c2ebf3fe/PROJECT/SRS/PicturesWiki/AASSecurityModel.png"  width="400">
+Security role informations are stored in the "myAASwithGlobalSecurityMetaModel".
+
+<img src="https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96117377/2ccfeb55-c20f-41ea-ab83-6b41985cc7d2"  width="400">
 
 
 ### 5.1.1 Role 0
