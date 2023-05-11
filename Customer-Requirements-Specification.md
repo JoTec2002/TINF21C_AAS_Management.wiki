@@ -62,7 +62,7 @@ This section reflects on different business processes and use cases which shall 
 
 ## 3.1 Use Cases
 
-![Untitled-2](https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96302829/f055240e-c128-4810-96f8-7e30c8882485)
+<img width="905" alt="Untitled-2" src="https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96302829/2e142d3b-84fe-4247-ac89-6a6e68b18ead">
 
 _Figure 1: Use Case Overview Diagram_
 
