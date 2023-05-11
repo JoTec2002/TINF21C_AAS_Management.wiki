@@ -62,7 +62,7 @@ This section reflects on different business processes and use cases which shall 
 
 ## 3.1 Use Cases
 
-<img width="905" alt="Untitled-2" src="https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96302829/2e142d3b-84fe-4247-ac89-6a6e68b18ead">
+<img width="500" alt="Untitled-2" src="https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96302829/2e142d3b-84fe-4247-ac89-6a6e68b18ead">
 
 _Figure 1: Use Case Overview Diagram_
 
@@ -71,11 +71,11 @@ _Figure 1: Use Case Overview Diagram_
 | **Title**               | Log-In                          |
 | **Use Cases Objective** | User wants to log into account. |
 
-<img width="508" alt="Blank diagram" src="https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96302829/7a592fa1-42bb-42d8-8e7e-450c4db1ed29">
+<img width="500" alt="Blank diagram" src="https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96302829/7a592fa1-42bb-42d8-8e7e-450c4db1ed29">
 
 _Figure 2a: \<AASM-UC.01\> User logs in_
 
-<img width="754" alt="Blank diagram-2" src="https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96302829/8f408def-a44d-48ea-a35f-8f742d7cf49d">
+<img width="500" alt="Blank diagram-2" src="https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96302829/8f408def-a44d-48ea-a35f-8f742d7cf49d">
 
 _Figure 2b: \<AASM-UC.01\> User assignment to corresponding role_
 
@@ -84,7 +84,7 @@ _Figure 2b: \<AASM-UC.01\> User assignment to corresponding role_
 | **Title**               | Log-Out                               |
 | **Use Cases Objective** | User wants to log out of his account. |
 
-<img width="688" alt="Blank diagram-3" src="https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96302829/1a38b912-48a5-47cb-b992-e6eea16e1df4">
+<img width="500" alt="Blank diagram-3" src="https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96302829/1a38b912-48a5-47cb-b992-e6eea16e1df4">
 
 _Figure 3: \<AASM-UC.02\> User logs out_
 
@@ -93,7 +93,7 @@ _Figure 3: \<AASM-UC.02\> User logs out_
 | **Title**               | Managing own Account                                                                                              |
 | **Use Cases Objective** | The user wants to use the self-services for e-mail and password change to modify these components of the account. |
 
-[Blank diagram-4.pdf](https://github.com/JoTec2002/TINF21C_AAS_Management/files/11452417/Blank.diagram-4.pdf)
+<img width="500" alt="Blank diagram-4" src="https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96302829/ffc09fdf-988c-4230-a1a2-0bc995d71404">
 
 _Figure 4: \<AASM-UC.03\> User changes password or email address_
 
@@ -102,7 +102,7 @@ _Figure 4: \<AASM-UC.03\> User changes password or email address_
 | **Title**               | Administrate AAS content                         |
 | **Use Cases Objective** | The user wants to add or delete the AAS content. |
 
-[Blank diagram-5.pdf](https://github.com/JoTec2002/TINF21C_AAS_Management/files/11452426/Blank.diagram-5.pdf)
+<img width="500" alt="Blank diagram-5" src="https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96302829/f65caf36-7100-43a3-80bd-e70a13b71575">
 
 _Figure 5: \<AASM-UC.04\> User administrates AAS content_
 
@@ -111,7 +111,7 @@ _Figure 5: \<AASM-UC.04\> User administrates AAS content_
 | **Title**               | Administrate accounts                                                                                                              |
 | **Use Cases Objective** | The user wants to add or delete accounts. The user also wants to divide the accounts into user groups (Basic, Advanced and Admin). |
 
-[Blank diagram-6.pdf](https://github.com/JoTec2002/TINF21C_AAS_Management/files/11452430/Blank.diagram-6.pdf)
+<img width="500" alt="Blank diagram-6" src="https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96302829/48f19f3d-231d-483f-af99-ed8c8ec67149">
 
 _Figure 6: \<AASM-UC.05\> User administrates accounts_
 
@@ -120,7 +120,7 @@ _Figure 6: \<AASM-UC.05\> User administrates accounts_
 | **Title**               | Find asset                                                                                                     |
 | **Use Cases Objective** | The user searches for an asset to find it in the GUI or receives a notification that the asset is not present. |
 
-[Blank diagram-7.pdf](https://github.com/JoTec2002/TINF21C_AAS_Management/files/11452435/Blank.diagram-7.pdf)
+<img width="500" alt="Blank diagram-7" src="https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96302829/63ceac1b-41f7-4fcb-a7b2-025a790bd0b6">
 
 _Figure 7: \<AASM-UC.06\> User searches asset_
 
@@ -129,7 +129,7 @@ _Figure 7: \<AASM-UC.06\> User searches asset_
 | **Title**               | Display asset                                                                       |
 | **Use Cases Objective** | The user finds the asset and clicks on it for display purposes and further details. |
 
-[Blank diagram-8.pdf](https://github.com/JoTec2002/TINF21C_AAS_Management/files/11452439/Blank.diagram-8.pdf)
+<img width="500" alt="Blank diagram-8" src="https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96302829/bf30f4f1-45d4-4c11-93c2-706a8239d6f5">
 
 _Figure 8: \<AASM-UC.07\> User wants to display asset_
 
