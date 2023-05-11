@@ -23,7 +23,8 @@ Rotebühlplatz 41
 | 0.5         | 21.10.2022 | Luka Dominik Pavic | Added Targetgroup and corrected Use Cases                      |
 | 0.6         | 28.10.2022 | Luka Dominik Pavic | Corrected Features, Product Data                               |
 | 0.7         | 8.11.2022  | Luka Dominik Pavic | Changed Targetgroup into User group, Corrected User group      |
-| 1.0         | 06.05.2023 | Luka Dominik Pavic | Deleted Business Case, corrected Use Cases and edited features |
+| 0.8         | 06.05.2023 | Luka Dominik Pavic | Deleted Business Case, corrected Use Cases and edited features |
+| 1.0         | 11.05.2023 | Luka Dominik Pavic | Corrected Product Data |
 
 # Table of content
 
@@ -165,7 +166,7 @@ The software should check whether an error has occurred. If an error occurs, the
 
 The following lists the data structures of the web application.
 
-## 5.1 /AASM-REQ7/ MongoDB
+## 5.1 /AASM-REQ7/ MongoDB Integration
 
 The web application should enable persistent data storage with MongoDB as the database management system used.
 
