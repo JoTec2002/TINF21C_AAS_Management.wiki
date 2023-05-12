@@ -14,6 +14,7 @@
 | 0.2 | 09.11.2022 | Jonas Graubner | Added Subsystem Specification |
 | 0.3 | 03.04.2023 | Jonas Graubner | Changed AASX Server implementation |
 | 0.4 | 28.04.2023 | Jonas Graubner | Changed Module implementation |
+| 1.0 | 12.05.2023 | Jonas Graubner | Finalization |
 
 # Table of content
 - [1 Introduction](#1-introduction)
@@ -68,8 +69,8 @@ The Web frontend Calls the API and provides the user with an Interface for the A
 | Service | The MongoDB Server provides a reliable place to store all AAS Assets. |
 | Interfaces | MongoDB C# Driver |
 | External data | none |
-| Storage location | _This shall be added in the fourth semester_ |
-| Module documentation | --- |
+| Storage location | https://github.com/JoTec2002/TINF21C_AAS_Management/blob/main/SOURCE/Server/aasx-server/src/AasxServerStandardBib/MongoDBInterface.cs|
+| Module documentation | https://github.com/JoTec2002/TINF21C_AAS_Management/wiki/MOD01-MongoDB |
 <br/>
 
 ## 5.2 MOD02 AASX Server
@@ -80,8 +81,8 @@ The Web frontend Calls the API and provides the user with an Interface for the A
 | Service | The connection between the Backend and the Frontend is realised via the REST-API. All Data that is shown in the Frontend is provided via the REST-API. The API is sending the Data according to the user role. |
 | Interfaces | software, REST-API |
 | External data | none |
-| Storage location | _This shall be added in the fourth semester_ |
-| Module documentation | --- |
+| Storage location | https://github.com/JoTec2002/TINF21C_AAS_Management/tree/main/SOURCE/Server/aasx-server/src/IO.Swagger.V1RC03/Services |
+| Module documentation | https://github.com/JoTec2002/TINF21C_AAS_Management/wiki/MOD02-AASX-Server |
 <br />
 
 ## 5.3 MOD03 Web Asset View
@@ -92,8 +93,8 @@ The Web frontend Calls the API and provides the user with an Interface for the A
 | Service | The Web Asset View allows the user to View the Assets provided via the Server API. The user can login an perform actions according to his user role. Any unsolvable error is presented to the user. |
 | Interfaces | Software, REST-API, Web View |
 | External data | none |
-| Storage location | _This shall be added in the fourth semester_ |
-| Module documentation | --- |
+| Storage location | https://github.com/JoTec2002/TINF21C_AAS_Management/blob/main/SOURCE/frontend/src/Pages/Guest.js |
+| Module documentation | https://github.com/JoTec2002/TINF21C_AAS_Management/wiki/MOD03-Web-Asset-View |
 <br />
 
 ## 5.4 MOD04 Web User Administration
@@ -104,8 +105,8 @@ The Web frontend Calls the API and provides the user with an Interface for the A
 | Service | Via the Web Administration the user can add, edit and delete users. The user can login an perform actions according to his user role. Any unsolvable error is presented to the user. |
 | Interfaces | Software, REST-API |
 | External data | none |
-| Storage location | _This shall be added in the fourth semester_ |
-| Module documentation | --- |
+| Storage location | https://github.com/JoTec2002/TINF21C_AAS_Management/blob/main/SOURCE/frontend/src/Pages/AdminDashboard.js |
+| Module documentation | https://github.com/JoTec2002/TINF21C_AAS_Management/wiki/MOD04-Web-User-Administration |
 <br />
 
 
