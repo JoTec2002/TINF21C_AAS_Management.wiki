@@ -136,11 +136,6 @@ You can afterwards create your own static files
 In the Executable Folder under frontend you find the frontend pre build as static files. Just copy these to your Webserver.
 
 
-### Frontend requirements:
-+ React Bootstrap: https://react-bootstrap.github.io/getting-started/introduction
-+ Axios: https://github.com/axios/axios
-
-
 # 3 Graphical User Interface
 ## 3.1 Home Page
 
