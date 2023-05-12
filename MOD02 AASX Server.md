@@ -12,6 +12,7 @@
 | --- | --- | --- | --- |
 | 0.1 | 02.05.2023 | Jonas Graubner | Created 1-3 |
 | 0.1 | 08.05.2023 | Jonas Graubner | Created 4-6 |
+| 1.0 | 12.05.2023 | Jonas Graubner | Finalization |
 
 
 # Table of content
@@ -80,6 +81,13 @@ To accomidate all requirements the Server was modified in multiple ways.
 First was added an extra Class which houses the MongoDB Interface (s. MOD01).
 In the second step all internal API Methods were rewritten to read from MongoDB instead of the internal Array.
 Lastly the security Check Method was enhanced so that it can accomidate a more widly type of request from the V3 standard.
+
+Place in Code:
+Startup: [SOURCE/Server/aasx-server/src/AasxServerStandardBib/Program.cs](https://github.com/JoTec2002/TINF21C_AAS_Management/blob/main/SOURCE/Server/aasx-server/src/AasxServerStandardBib/Program.cs)
+
+File API: [SOURCE/Server/aasx-server/src/IO.Swagger.V1RC03/Services/AasxFileServerInterfaceService.cs](https://github.com/JoTec2002/TINF21C_AAS_Management/blob/main/SOURCE/Server/aasx-server/src/IO.Swagger.V1RC03/Services/AasxFileServerInterfaceService.cs)
+
+AssetAdministrationShellEnvironmentAPI: [SOURCE/Server/aasx-server/src/IO.Swagger.V1RC03/Services/AssetAdministrationShellEnvironmentService.cs](https://github.com/JoTec2002/TINF21C_AAS_Management/blob/main/SOURCE/Server/aasx-server/src/IO.Swagger.V1RC03/Services/AssetAdministrationShellEnvironmentService.cs)
 
 # 7. Module Tests
 
