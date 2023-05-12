@@ -41,6 +41,8 @@ AASX server - server, that can store AAS assets and has a standardized API speci
 ## 3.1. User View
 
 This is the main view the user will encounter.
+![image](https://github.com/JoTec2002/TINF21C_AAS_Management/assets/82174634/10617d6d-298f-4361-97fc-5c72393802ff)
+
 
 ## 3.2. Requirements
 
