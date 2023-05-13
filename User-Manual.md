@@ -6,6 +6,7 @@
 | 0.1 | 17.04.2023 | Paul Brenner | Created User Manual |
 | 0.2 | 28.04.2023 | Jonas Graubner | Add installation description |
 | 0.3 | 11.05.2023 | Selvana Ayunda | GUI description |
+| 0.4 | 13.05.2023 | Paul Brenner | Add error description |
 
 ***
 # 1 Introduction
