@@ -156,9 +156,9 @@ enter your access data to access more infos
 ## 3.3 More Infos in Asset Deteils:
 ![image](https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96350423/58e168ff-dfce-4366-9243-8a54d4c5289f)
 infos are clickable
-## 3.4 Admindashboard:
+## 3.4 Admin-Dashboard:
 ![image](https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96350423/c014e725-b308-4798-a90e-6fa06a550834)
-go to admindashboard
+go to Admin-Dashboard
 ![image](https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96350423/8be9c09e-0806-433e-8baf-39492e79350c)
 * 1. Search function
 * 2. Members
