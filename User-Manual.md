@@ -175,6 +175,25 @@ go to Admin-Dashboard
 ![image](https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96350423/bdbfff8f-b9ce-4288-b178-516992ea0937)
 as admin you can delete asset
 
+# 4 Error messages
+## Possible error messages
+The function "errorHandling.js" provides the possible error messages:
+* preDefinedErrors[100] = "User rights insufficient to load all data. Please login to see all Data.";
+* preDefinedErrors[150] = "Unknown Internal Server Error."
+* preDefinedErrors[151] = "Internal Server Error. File already exists."
+* preDefinedErrors[152] = "Internal Server Error. Requested File not found."
+* preDefinedErrors[153] = "Internal Server Error. Filepath has wrong format please check AASX file."
+* preDefinedErrors[500] = "AASX Server not available, please check your Server address."
 
+## preDefinedErrors[100] = "User rights insufficient to load all data. Please login to see all Data."
+There may be files which have no content that is accessible for this user role (e.g. the Security Submodel). This results in this error message and can be fixed by using the corresponding role.
 
+## preDefinedErrors[150] = "Unknown Internal Server Error."
 
+## preDefinedErrors[151] = "Internal Server Error. File already exists."
+This error occurs when the user tries to upload a file with an already existing AAS-ID. This error can be fixed by replacing the AAS-ID.
+
+## preDefinedErrors[152] = "Internal Server Error. Requested File not found."
+This error can occur if
+* file was deleted from the Server by another instance after loading the frontend
+* when opening a submodel a referenced document is not available in the submodel path
