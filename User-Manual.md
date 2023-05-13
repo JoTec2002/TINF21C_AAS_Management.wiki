@@ -197,3 +197,8 @@ This error occurs when the user tries to upload a file with an already existing 
 This error can occur if
 * file was deleted from the Server by another instance after loading the frontend
 * when opening a submodel a referenced document is not available in the submodel path
+
+## preDefinedErrors[153] = "Internal Server Error. Filepath has wrong format please check AASX file."
+
+## preDefinedErrors[500] = "AASX Server not available, please check your Server address."
+Error occurs if the selected AASX Server is not available. This can be a temporary or a permanent problem.
