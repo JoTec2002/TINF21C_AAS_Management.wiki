@@ -48,8 +48,8 @@ The Frontend is Build using the React framework, a JavaScript library for buildi
 The AASX-Server is based on the AASX Server of the IDTA (Branch "MasterV3" - Commit [c5091b4b53d6788bff7865de3a39cb084a734981](https://github.com/admin-shell-io/aasx-server/commit/c5091b4b53d6788bff7865de3a39cb084a734981)). This Server was modified so that it communicates with an MongoDB for persistent storage. The Server is started with the security active.
 
 # 3 Architecture
+<img width="1153" alt="Screenshot 2023-05-17 154103" src="https://github.com/JoTec2002/TINF21C_AAS_Management/assets/82174634/560aff71-6276-44dd-9efe-466e529526a7">
 
-![image](https://user-images.githubusercontent.com/82174634/229571618-83695751-c52f-4f96-8e1e-74c3d1162dab.png)
 The Application is split into the Server Side and the Client Side. The Server Side contains an MongoDB Instance and the AASX Server. The Client Side contains the Web frontend.<br/>
 The MongoDB handles all Storgae Operations.<br/>
 The AASX Server provides thee REST-API for the frontend and the Connection to the MongoDB. Furthermore is an Authentification Server provided by the AASX Server to handle the different user roles.<br />
@@ -60,7 +60,8 @@ The Web frontend Calls the API and provides the user with an Interface for the A
 
 # 5 Subsystem Specification
 
-![image](https://user-images.githubusercontent.com/82174634/229571762-5023182d-f440-46e0-a79c-634927c930cb.png)
+![image](https://github.com/JoTec2002/TINF21C_AAS_Management/assets/82174634/717575e5-eb24-4392-ac2c-7cc9ca12a53f)
+
 
 ## 5.1 MOD01 MongoDB
 
