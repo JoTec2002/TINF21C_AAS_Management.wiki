@@ -4,6 +4,7 @@
 | --- | --- | --- | --- |
 | 0.1 | 24.04.2023 | Mohaddeseh Tibashi, Selvana Ayunda | Created and add executing plann |
 | 0.2 | 25.04.2023 | Selvana Ayunda | Added Testschedule |
+| 0.3| 17.05.2023 | Selvana Ayunda | Change feature and executing plan |
 
 # 1.	Introduction
 ## 1.1	Purpose
@@ -26,13 +27,12 @@ The testing scope for AAS Management is determined by the functions specified in
 # 3.	Features
 |Req-ID       |Functionality|Priority|T ID|
 |-------------|--------------------|--|--|
-|UC01 |Allow user to login |A|T001|
-|UC02 |Allow user to logout|A|T002|
-|UC03 |Allow user to edit their profile|B|T003|
-|UC04 |Allow user „Admin “ to add or delete the content|A|T004|
-|UC05|Allow user “Admin “ to add or delete user and choose the role on admin Dashboard|A|T005|
-|UC06 |Allow user to get notification if Asset dosn’t exist |A|T006|
-|UC07 |Allow user to choose Asset and look at the deteils |A|T007|
+|AASM-REQ1: Default landing page - GUI Components | browse the package explorer with AAS content, log in to an account, access to a customized package explorer with an extension of more functions and dynamically customized content depending on the user's user group, and logout|A|T001,T002,T003, T004, T005,T006|
+|AASM-REQ2: Identity & Access Management |centralized management of identities and access permissions, with role-based access rights|A||
+|AASM-REQ3: AAS content data management |admin has  the possibility to upload and delete AAS content|B||
+|AASM-REQ4: Search functionalities | find desired AAS content using search functions|A||
+|AASM-REQ6: Error Display|Handle and report errors like no entries found, unexpected errors, etc.|A|T003|
+| |Allow user to change Server-URL|A||
 # 4.	Overall Strategy and Approach
 ## 4.1 Testing Strategy
 The testing strategy for the AAS Management application involves a comprehensive approach that includes manual and automated testing techniques. The testing will begin with unit testing, followed by integration testing, system testing, user acceptance testing, and regression testing. The testing team will work closely with the development team to ensure that any defects or errors are identified and fixed promptly. The testing will be conducted in a controlled environment that mimics the production environment, and the goal is to ensure that the application meets all the established requirements, is free from defects and errors, and is ready for release to end-users.
@@ -92,109 +92,194 @@ Defining Suspension Criteria and Resumption Requirements can improve the efficie
 •	The test data will be updated as needed to ensure that it remains relevant to the testing activities being performed.
 •	A tracking system will be used to keep track of all test data and ensure that it is being used correctly during testing.
 # 5.Executing Plan
-UC01
+
 |Testcase ID|	T001|
 |------------|--------| 
-|TC Name |	User login|
+|TC Name |	User login for advanced|
 |Req-ID |	UC01 |
 |Description| 	This test cases verifies that user can log in with correct Email and Password|
 
  
-|Step| 	Action| Expected result| 
-|----|--------|--------| 
-|1| |	Open Frontend| 	 Page loaded |
-|2 |	Click on log in button|  	You see the pop-up window| 
-|3 |	Enter valid e-mail address and password.| 	You can type in text fields| 
-|4 |	Click on the "Login" button.| 	you see home page you’re your email address and logout Butten on top| 
+|Step| 	Action|Data| Expected result| 
+|----|--------|----|---------------| 
+|1 |Open Website |https://jotec2002.github.io/TINF21C_AAS_Management/|Website is open| 	
+|2 |	Click on log in button|  	|the pop-up window appears| 
+|3 |	Enter valid e-mail address and password.| email: advanced@example.com password: advanced	|type login data in text fields| 
+|4 |	Click on the "Login" button.| 	|login successfully, email adress as dropdown with log out appears| 
+
+
+|Testcase ID|	T002|
+|------------|--------| 
+|TC Name |	User login for admin|
+|Req-ID |	UC02 |
+|Description| 	This test cases verifies that user can log in with correct Email and Password|
+
+ 
+|Step| 	Action|Data| Expected result| 
+|----|--------|----|---------------| 
+|1 |Open Website |https://jotec2002.github.io/TINF21C_AAS_Management/|Website is open| 	
+|2 |	Click on log in button|  	|the pop-up window appears| 
+|3 |	Enter valid e-mail address and password.| email: admin@example.com password: admin	|type login data in text fields| 
+|4 |	Click on the "Login" button.| 	|login successfully,User Management , Add Asset  , and email adress as dropdown with logout appear on navbar| 
  
  
-UC02 
-|Testcase |ID |	T002 |
+|Testcase ID|	T003|
+|------------|--------| 
+|TC Name |	User login for invalid access|
+|Req-ID |	UC03 |
+|Description| 	This test cases verifies that user with invalid acess can't log in|
+
+ 
+|Step| 	Action|Data| Expected result| 
+|----|--------|----|---------------| 
+|1 |Open Website |https://jotec2002.github.io/TINF21C_AAS_Management/|Website is open| 	
+|2 |	Click on log in button|  	|the pop-up window appears| 
+|3 |	Enter valid e-mail address and password.| email: blabla@example.com password: ss|type login data in text fields| 
+|4 |	Click on the "Login" button.| 	|error massage with login failed show| 
+ 
+
+|Testcase |ID |	T004 |
 |--------|----|------|
 |TC Name |	User logout| 
-|Req-ID |	UC02 |
+|Req-ID |	UC04 |
 |Precondition| 	User is already logged in| 
 |Description |	This test cases verifies that user can log out successfully|  
  
  
-|Step| 	Action| 	Expected result| 
-|----|--------|-------------------------|
-|1| 	Click on log out button|  	Home paged reloaded automatically and you see log in Butten on top| 
+|Step| 	Action|Data 	|Expected result| 
+|----|--------|---------|----------------|
+|1| 	Click on dropdown email|  |logout button shows|
+|2|Click on log out button|  |email on navbar will be deseppear|
  
-UC03 
-|Testcase ID |	T003| 
-|---------|-----|
-|TC Name|	Change Email and Password |
-|Req-ID| 	UC03| 
-|Precondition| 	The user is already logged in, has the current password of the account and the database system is running. |
-|Description| 	The user wants to use the self-services for e-mail and password change to modify these components of the account. |
- 
- 
-|Step| 	Action|	Expected result| 
-|-----|---------|-----------------|
-|1 |	Click on Setting| Setting page opened|  
-|2 |	Click on profile| 	You see your information, but they are inactive| 
-|3 |	Click on edit  |	You can edit your information |
-|4 |	Click on save| 	Your information is saved and text fields are inactive and you see edit button again. |
- 
-UC04 
-|Testcase ID| 	T004| 
-|-----------|--------|
-|TC Name |	Administrate AAS content|
-|Req-ID |	UC04 |
-|Precondition |	User is already as admin logged in on Admin Dashboard|
-|Description |	This test cases verifies that admin can add  or delete the AAS Content successfully|  
+|Testcase |ID |	T005 |
+|--------|----|------|
+|TC Name |	Asset and their Submodels| 
+|Req-ID |	|
+|Precondition| 	user is on homepage| 
+|Description |	This test cases verifies that basic-user has only limited submodels  |  
  
  
-|Step |	Action| 	Expected result| 
-|-----|--------|----------------|
-|1 |	Click edit button | 	You cann see all asset |
-|2|	Click add button|	You can add asset|
-|3|	Click delete button|	You can delete asset|
-|4|	Click save to save changes|	The asset will be uptodate|
+|Step| 	Action|Data 	|Expected result| 
+|----|--------|---------|----------------|
+|1| 	Click on AAS_WEISS_HN400607 (Asset)|  |Show Nametamplate and TechnicalData on rightside |
 
-UC05 
-|Testcase ID |	T005|
+|Testcase |ID |	T006 |
+|--------|----|------|
+|TC Name |	Asset and their Submodels| 
+|Req-ID |	|
+|Precondition| 	user is on homepage and login as advanced| 
+|Description |	This test cases verifies advanced has more submodels as basic  |  
+ 
+ 
+|Step| 	Action|Data 	|Expected result| 
+|----|--------|---------|----------------|
+|1| 	Click on AAS_WEISS_HN400607 (Asset)|  |Show more than Nametamplate and TechnicalData on rightside |
+
+|Testcase |ID |	T007 |
+|--------|----|------|
+|TC Name |	Asset and their Submodels| 
+|Req-ID |	|
+|Precondition| 	user is on homepage and login as admin| 
+|Description |	This test cases verifies admin has more submodels as basic  |  
+ 
+ 
+|Step| 	Action|Data 	|Expected result| 
+|----|--------|---------|----------------|
+|1| 	Click on AAS_WEISS_HN400607 (Asset)|  |Show more than Nametamplate and TechnicalData on rightside |
+
+
+|Testcase ID |	T008| 
+|---------|-----|
+|TC Name|	Admin can change role other users |
+|Req-ID| 	| 
+|Precondition| 	The user is already logged in as admin  |
+|Description| 	The admin wants to use admin dashboard to role of the other user  |
+ 
+ 
+|Step| 	Action|Data|Expected result| 
+|-----|-------|--|-----------------|
+|1 |	Click on User Management|  |Admin Dashboard appears|  
+|2 |	Click on edit icon on advanced| 	|Popup Edit appears| 
+|3 |	Enter new admin password and choose new role|  |password: admin, role:admin	|edit your information |
+|4 |	Click on submit edited account| 	|advaced has role as admin |
+
+ 
+
+|Testcase ID| 	T009| 
+|-----------|--------|
+|TC Name |	Delete AAS content|
+|Req-ID |	 |
+|Precondition |	User is already as admin logged in on Admin Dashboard|
+|Description |	This test cases verifies that admin can delete the AAS Content successfully|  
+ 
+ 
+|Step |	Action| Data	|Expected result| 
+|-----|--------|------|----------|
+|1| 	Click on AAS_WEISS_HN400607 (Asset)|  |Submodels appears on rightside |
+|2|	Click delete button|	|delete dialog appear|
+|3|	Click delete button|	|Asset will be deleted, redirect to homepage|
+
+|Testcase ID| 	T010| 
+|-----------|--------|
+|TC Name |	Add AAS content|
+|Req-ID |	 |
+|Precondition |	User is already as admin logged in on Admin Dashboard|
+|Description |	This test cases verifies that admin can add the AAS Content successfully|  
+ 
+ 
+|Step |	Action| Data	|Expected result| 
+|-----|--------|------|----------|
+|1| 	Click on Add Asset in Navigationbar|  |Addasset page appear |
+|2|	Choose file .assx |file:https://demo-digital-twin.r-stahl.com/ids/asset/123456789 choose:RStahl_220381_123456789_Instance.aasx 	|file information appear|
+|3|	Enter AAS-ID| AAS-ID: https://demo-digital-twin.r-stahl.com/ids/asset/123456789	|Alert to say that the asset is added|
+
+
+
+|Testcase ID |	T011|
 |------------|--------|
-|TC Name |	Administrate Accounts|
-|Req-ID |	UC05|
-|Precondition| 	User is already logged in as admin on admin dashboard|
-|Description| 	This test cases verifies that user can create or delete user successfully|  
+|TC Name |	Search function|
+|Req-ID |	|
+|Precondition| 	User is on homepage|
+|Description| 	This test cases verifies that user can find specific asset|  
+ 
+ 
+|Step 	|Action |	|Expected result |
+|-------|------|---------|-------|
+|1 |	Enter name of specific asset|serach: AAS_WEISS_HN400607|just AAS_WEISS_HN400607 on Assetbar appears| 
+
+|Testcase ID |	T012|
+|------------|--------|
+|TC Name |	Change Server|
+|Req-ID |	|
+|Precondition| 	User is on homepage|
+|Description| 	This test cases verifies that user can change URL-Server| 
+ 
+ 
+|Step 	|Action|Data 	|Expected result |
+|-------|------|---------|-------|
+|1 |	Enter new URL-Server|URL-Server:https://ccae4836-001e-48c2-a4f9-235554f9400b.ma.bw-cloud-instance.org/| URL-Server in placeholder| 
+|2 | Click enter button on your keyboard or click on change button on Navigationbar||Assets will be change|
+ 
+|Testcase ID |	T01|
+|------------|--------|
+|TC Name |	Creat new user|
+|Req-ID |	|
+|Precondition| 	User is login as admin and is already on Admin dashboard|
+|Description| 	This test cases verifies that admin can add new user | 
  
  
 |Step 	|Action 	|Expected result |
 |-------|------|----------------|
-|1 |	Click Create Account|	You are on Create new account dashboard | 
-|2|	Enter username, password and choose role|	New account is created|
-|3|	Click delete icon|	You see Pop-Up for confirmation |
-|4|	Click delete|	The user will be deleted|
-|5|	Click close|	Confirmation windows will be closed|
-UC06 
-|Testcase ID |	T006|
-|------------|-------|
-|TC Name |	Find asset|
-|Req-ID|	UC06|
-|Precondition| 	Page is allready loaded| 
-|Description| 	This test cases verifies that user can get notification if asset doesn’t exist successfully  |
- 
- 
-|Step |	Action |	Expected result |
-|-------|-----|-----------------|
-|1 	|Enter asset name in  search-field |	You see asset while typing| 
-|2	|Completed enter asset name|	You see nothing as result|
- 
-UC07 
-|Testcase ID| 	T007|
-|-----------|--------|
-|TC Name |	Display asset|
-|Req-ID 	|UC07|
-|Precondition| 	Page is allready loaded|
-|Description |	This test cases verifies that user can click on asset and get details asset successfully | 
- 
+|1 |	Click on Create account button||Pop-Up Create Account appears| 
+|2 | Enter new user access |Username:wuseldusel@wusel.dusel Password: advanced Role: advanced|Enter user access|
+|3 | Click on Submit new account| |new user will be appear|
 
- |Step| 	Action |	Expected result| 
-|------|----------------|-----------------------|
-|1 |	Click on asset | 	On right side, you cann see deteils asset|  
+
+
+
+
+ 
+ 
 
 # 6.	Defect Reporting
 ## 6.1	Defect Tracking
