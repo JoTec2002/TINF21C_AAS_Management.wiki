@@ -249,7 +249,7 @@ Defining Suspension Criteria and Resumption Requirements can improve the efficie
 |Description| 	This test cases verifies that user can find specific asset|  
  
  
-|Step 	|Action |	|Expected result |
+|Step 	|Action |Data	|Expected result |
 |-------|------|---------|-------|
 |1 |	Enter name of specific asset|serach: AAS_WEISS_HN400607|just AAS_WEISS_HN400607 on Assetbar appears| 
 
@@ -265,8 +265,8 @@ Defining Suspension Criteria and Resumption Requirements can improve the efficie
  
 |Step 	|Action|Data 	|Expected result |
 |-------|------|---------|-------|
-|1 |	Enter new URL-Server|URL-Server:https://ccae4836-001e-48c2-a4f9-235554f9400b.ma.bw-cloud-instance.org/| URL-Server in placeholder| 
-|2 | Click enter button on your keyboard or click on change button on Navigationbar||Assets will be change|
+|1 |Enter new URL-Server|URL-Server:https://ccae4836-001e-48c2-a4f9-235554f9400b.ma.bw-cloud-instance.org/| URL-Server in placeholder| 
+|2 | Click enter button on your keyboard or click on change button on Navigationbar| |Assets will be change|
 
 ## 5.13 Test Case Create New User
 |Testcase ID |	T013|
@@ -277,10 +277,10 @@ Defining Suspension Criteria and Resumption Requirements can improve the efficie
 |Description| 	This test cases verifies that admin can add new user | 
  
  
-|Step 	|Action 	|Expected result |
-|-------|------|----------------|
-|1 |	Click on Create account button||Pop-Up Create Account appears| 
-|2 | Enter new user access |Username:wuseldusel@wusel.dusel Password: advanced Role: advanced|Enter user access|
+|Step 	|Action|Data 	|Expected result |
+|-------|------|---------|-------|
+|1 |	Click on Create account button| |Pop-Up Create Account appears| 
+|2 | Enter new user access |Username:wuseldusel@wusel.dusel Password: advanced Role: advanced | Enter user access|
 |3 | Click on Submit new account| |new user will be appear|
 
 ## 5.14 Test Case Delete
