@@ -292,8 +292,8 @@ Defining Suspension Criteria and Resumption Requirements can improve the efficie
 |Description| 	This test cases verifies that admin can delete user | 
  
  
-|Step 	|Action 	|Expected result |
-|-------|------|----------------|
+|Step 	|Action|Data 	|Expected result |
+|-------|------|--------|--------|
 |1 |	Click on delete icon |user:wuseldusel@wusel.dusel|Pop-Up Delete appears| 
 |2 | Click on delete ||User doesn't exist anymore|
 
