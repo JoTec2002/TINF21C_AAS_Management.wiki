@@ -32,7 +32,7 @@ The testing scope for AAS Management is determined by the functions specified in
 |AASM-REQ3: AAS content data management |admin has  the possibility to upload and delete AAS content|B| T009,T010|
 |AASM-REQ4: Search functionalities | find desired AAS content using search functions|A|T011|
 |AASM-REQ6: Error Display|Handle and report errors like no entries found, unexpected errors, etc.|A|T003|
-| |Allow user to change Server-URL|A||
+| |Allow user to change Server-URL|A|T012|
 # 4.	Overall Strategy and Approach
 ## 4.1 Testing Strategy
 The testing strategy for the AAS Management application involves a comprehensive approach that includes manual and automated testing techniques. The testing will begin with unit testing, followed by integration testing, system testing, user acceptance testing, and regression testing. The testing team will work closely with the development team to ensure that any defects or errors are identified and fixed promptly. The testing will be conducted in a controlled environment that mimics the production environment, and the goal is to ensure that the application meets all the established requirements, is free from defects and errors, and is ready for release to end-users.
