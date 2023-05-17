@@ -28,9 +28,9 @@ The testing scope for AAS Management is determined by the functions specified in
 |Req-ID       |Functionality|Priority|T ID|
 |-------------|--------------------|--|--|
 |AASM-REQ1: Default landing page - GUI Components | browse the package explorer with AAS content, log in to an account, access to a customized package explorer with an extension of more functions and dynamically customized content depending on the user's user group, and logout|A|T001,T002,T003, T004, T005,T006|
-|AASM-REQ2: Identity & Access Management |centralized management of identities and access permissions, with role-based access rights|A||
-|AASM-REQ3: AAS content data management |admin has  the possibility to upload and delete AAS content|B||
-|AASM-REQ4: Search functionalities | find desired AAS content using search functions|A||
+|AASM-REQ2: Identity & Access Management |centralized management of identities and access permissions, with role-based access rights|A|T008,T012,T013, T014|
+|AASM-REQ3: AAS content data management |admin has  the possibility to upload and delete AAS content|B| T009,T010|
+|AASM-REQ4: Search functionalities | find desired AAS content using search functions|A|T011|
 |AASM-REQ6: Error Display|Handle and report errors like no entries found, unexpected errors, etc.|A|T003|
 | |Allow user to change Server-URL|A||
 # 4.	Overall Strategy and Approach
