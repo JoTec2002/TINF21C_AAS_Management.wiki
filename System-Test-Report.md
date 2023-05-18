@@ -58,7 +58,7 @@ The System Test Report (STR) records the outcomes of tests that originated from 
 |1 |Open Website |https://jotec2002.github.io/TINF21C_AAS_Management/|Website is open| 	
 |2 |	Click on log in button|  	|the pop-up window appears| 
 |3 |	Enter valid e-mail address and password.| email: blabla@example.com password: ss|type login data in text fields| 
-|4 |	Click on the "Login" button.| 	|error massage with login failed show| 
+|4 |	Click on the "Login" button.| 	|error massage with login failed appears| 
 |Tester :|Selvana Ayunda|
 |Date :|18.05.2023|
 |Test Case Result:| PASS|
@@ -200,7 +200,7 @@ The System Test Report (STR) records the outcomes of tests that originated from 
 |Date :|18.05.2023|
 |Test Case Result:| PASS|
 
-## 2.12 Test CaseChange Server
+## 2.12 Test Case Change Server
 
 |Testcase ID |	T012|
 |------------|--------|
