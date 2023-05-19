@@ -84,12 +84,12 @@ AAS Management is a web application and therefore only requires an Internet conn
 | **Involved Roles** | Any user, GUI and database interface |
 | **Triggering Event** | User opens the GUI and wants to log into user's account. |
 
-![Login](https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96117377/e6f931f8-a53d-4ae3-bc7c-5e8a9575e42c)
+<img src="https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96117377/e6f931f8-a53d-4ae3-bc7c-5e8a9575e42c"  width="400px">
 
 ![Login_v0 1](https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96117377/2a3a44ad-ebe7-4f4c-9d5d-ab0a7e30d67a)
 _Login Button_
 
-<img src="https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96117377/a5b8d2bf-001c-424e-afdb-9f73400ed75c"  width="50%" height="50%">
+<img src="https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96117377/a5b8d2bf-001c-424e-afdb-9f73400ed75c"  width="500px">
 
 _Input Dialoge for User Credentials_
 
@@ -103,7 +103,7 @@ _Input Dialoge for User Credentials_
 | **Involved Roles** | Any user and GUI |
 | **Triggering Event** | User wants to log out of account. |
 
-![Logout](https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96117377/ae81adb8-69ac-46fa-98ca-cb2951c3bb57)
+<img src="https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96117377/ae81adb8-69ac-46fa-98ca-cb2951c3bb57"  width="500px">
 
 ## 2.3 UC03 Managing own Account
 | **Nr. / ID** | \<AASM-UC.03\> |
@@ -115,9 +115,9 @@ _Input Dialoge for User Credentials_
 | **Involved Roles** | Any user, GUI and database interface |
 | **Triggering Event** | User wants to change password and/or e-mail address. |
 
-![ManagingOwnAccount](https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96117377/cefa7a10-d435-42dd-9511-c6bacc0bcbfc)
-
-![UserAssignment](https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96117377/4f936e34-fbb7-4305-bfe6-430e56a60373)
+<img src="https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96117377/cefa7a10-d435-42dd-9511-c6bacc0bcbfc"  width="500px">
+<br/>
+<img src="https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96117377/4f936e34-fbb7-4305-bfe6-430e56a60373"  width="500px">
 
 ## 2.4 UC04 Administrate AAS content
 | **Nr. / ID** | \<AASM-UC.04\> |
@@ -129,7 +129,7 @@ _Input Dialoge for User Credentials_
 | **Involved Roles** | User with role "Admin", GUI and database interface |
 | **Triggering Event** | User wants to add AAS content by uploading a .aasx file ("Add Asset") or delete AAS content.|
 
-![AdministrateAASContent](https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96117377/422bfcbd-3018-4f67-bd24-ef4249621179)
+<img src="https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96117377/422bfcbd-3018-4f67-bd24-ef4249621179"  width="600px">
 
 ## 2.5 UC05 Administrate Accounts
 | **Nr. / ID** | \<AASM-UC.05\> |
@@ -141,7 +141,7 @@ _Input Dialoge for User Credentials_
 | **Involved Roles** | User with role "Admin", GUI and database interface |
 | **Triggering Event** | User wants to add or delete accounts or divide the accounts into user groups. |
 
-![AdministrateAccounts](https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96117377/7a28e4c7-412b-498b-8a64-ae5209f3a993)
+<img src="https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96117377/7a28e4c7-412b-498b-8a64-ae5209f3a993"  width="600px">
 
 ## 2.6 UC06 Find asset
 | **Nr. / ID**   | \<AASM-UC.06\>  |
@@ -165,9 +165,9 @@ _Input Dialoge for User Credentials_
 | **Involved Roles** | Any user, GUI and database interface |
 | **Triggering Event** | User selects an Asset (by click) |
 
-<img src="https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96117377/95e076e5-a181-4568-9fe6-c40ee47d66f8">
-
-<img src="https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96117377/061f49b0-c6c0-4afd-9e1a-0ab93f620046"  width="600">
+<img src="https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96117377/95e076e5-a181-4568-9fe6-c40ee47d66f8" width="600">
+<br/>
+<img src="https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96117377/061f49b0-c6c0-4afd-9e1a-0ab93f620046"  width="900">
 
 # 3 Functional Requirements
 
@@ -178,11 +178,11 @@ _Input Dialoge for User Credentials_
 The GUI has a home page where the user can browse the package explorer with AAS content and log in to an account. When the user logs in, he gets access to a customized package explorer with an extension of more functions and dynamically customized content depending on the user's user group.
 
 ### 3.1.2 /AASM-REQ2/ Identity & Access Management
-<img src="https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96117377/714e04d4-eaf8-4dd1-9834-9e80095c6787" width="400">
+<img src="https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96117377/714e04d4-eaf8-4dd1-9834-9e80095c6787" width="600">
 
 _User Management - Settings Admin v0.2_
 
-<img src="https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96117377/e090192d-e4b2-4545-8263-e21b0a498119"  width="400">
+<img src="https://github.com/JoTec2002/TINF21C_AAS_Management/assets/96117377/e090192d-e4b2-4545-8263-e21b0a498119"  width="600">
 
 _User Management - Add user v0.2_
 
